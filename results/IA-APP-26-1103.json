@@ -1,0 +1,125 @@
+{
+  "application_no": "IA-APP-26-1103",
+  "customer": "Sunfield Agro Supplies Ltd",
+  "special_instructions": [
+    "Agricultural inputs and grain only"
+  ],
+  "advance_usd": 126400,
+  "advance_before_rounding_usd": 126400.0,
+  "binding_cap": "eligible × margin",
+  "caps": {
+    "requested amount": 170000.0,
+    "eligible × margin": 126400.0,
+    "available limit": 380000.0
+  },
+  "eligible_value_usd": 158000.0,
+  "tenor_days": 120,
+  "maturity_date": "2027-03-20",
+  "utilisation": 0.4928,
+  "risk_score": 65,
+  "risk_band": "HIGH",
+  "route": "L1 -> L2 -> L3",
+  "levels": [
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "flags": [
+    {
+      "id": "D01:INV 2026/0042:Already financed in IA-2026-0815",
+      "rule": "D01",
+      "severity": "CRITICAL",
+      "detail": "Already financed in IA-2026-0815",
+      "invoice": "INV 2026/0042",
+      "points": 40
+    },
+    {
+      "id": "P01::GRAIN-WHEAT 395.00 vs 280.0 (41.07%)",
+      "rule": "P01",
+      "severity": "MAJOR",
+      "detail": "GRAIN-WHEAT 395.00 vs 280.0 (41.07%)",
+      "invoice": "",
+      "points": 15
+    },
+    {
+      "id": "T10::Country risk MEDIUM",
+      "rule": "T10",
+      "severity": "MAJOR",
+      "detail": "Country risk MEDIUM",
+      "invoice": "",
+      "points": 10
+    }
+  ],
+  "invoices": [
+    {
+      "file": "doc_02.pdf",
+      "invoice_no": "INV 2026/0042",
+      "counterparty": "Greenleaf Fertilisers Co.",
+      "fx": 1.0,
+      "value_used_usd": 61500.0,
+      "goods": 61500.0,
+      "freight": 0.0,
+      "eligible_base_usd": 61500.0,
+      "eligible_value_usd": 0.0,
+      "ineligible": [
+        "D01"
+      ],
+      "billed": 150.0,
+      "shipped": 150.0,
+      "unit": "MT",
+      "shipped_ratio": 1.0,
+      "transport": [
+        {
+          "doc_no": "BL-BRV-771904",
+          "file": "doc_06.pdf",
+          "quantity": 150.0,
+          "unit": "MT"
+        }
+      ]
+    },
+    {
+      "file": "doc_03.pdf",
+      "invoice_no": "TG-7781",
+      "counterparty": "Tidewater Grain Traders Ltd",
+      "fx": 1.0,
+      "value_used_usd": 158000.0,
+      "goods": 158000.0,
+      "freight": 0.0,
+      "eligible_base_usd": 158000.0,
+      "eligible_value_usd": 158000.0,
+      "ineligible": [],
+      "billed": 400.0,
+      "shipped": 400.0,
+      "unit": "MT",
+      "shipped_ratio": 1.0,
+      "transport": [
+        {
+          "doc_no": "BL-CAS-20211",
+          "file": "doc_07.pdf",
+          "quantity": 400.0,
+          "unit": "MT"
+        }
+      ]
+    }
+  ],
+  "concentration": [
+    {
+      "party": "Tidewater Grain Traders Ltd",
+      "share": 100.0,
+      "warning": true,
+      "amount": 158000.0
+    },
+    {
+      "party": "Greenleaf Fertilisers Co.",
+      "share": 0.0,
+      "warning": false,
+      "amount": 0.0
+    }
+  ],
+  "prices": {
+    "FERT-UREA": 410.0,
+    "GRAIN-WHEAT": 395.0
+  },
+  "proposed_advance_usd": null,
+  "approved_advance_usd": null
+}

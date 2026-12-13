@@ -1,0 +1,138 @@
+{
+  "application_no": "IA-APP-26-1102",
+  "customer": "Northgate Textiles Ltd",
+  "special_instructions": [],
+  "advance_usd": 174000,
+  "advance_before_rounding_usd": 174003.5,
+  "binding_cap": "eligible × margin",
+  "caps": {
+    "requested amount": 190000.0,
+    "eligible × margin": 174003.5,
+    "available limit": 260000.0
+  },
+  "eligible_value_usd": 204710.0,
+  "tenor_days": 90,
+  "maturity_date": "2027-02-17",
+  "utilisation": 0.7133333333333334,
+  "risk_score": 10,
+  "risk_band": "LOW",
+  "route": "L1",
+  "levels": [
+    "L1"
+  ],
+  "flags": [
+    {
+      "id": "C00::doc_10.pdf ignored",
+      "rule": "C00",
+      "severity": "MINOR",
+      "detail": "doc_10.pdf ignored",
+      "invoice": "",
+      "points": 0
+    },
+    {
+      "id": "T06:NT-24019:Shipped 90.00% of invoice quantity",
+      "rule": "T06",
+      "severity": "MAJOR",
+      "detail": "Shipped 90.00% of invoice quantity",
+      "invoice": "NT-24019",
+      "points": 10
+    }
+  ],
+  "invoices": [
+    {
+      "file": "doc_02.pdf",
+      "invoice_no": "NT-24017",
+      "counterparty": "Marlowe Apparel Co.",
+      "fx": 1.08,
+      "value_used_usd": 66960.0,
+      "goods": 62000.0,
+      "freight": 0.0,
+      "eligible_base_usd": 66960.0,
+      "eligible_value_usd": 66960.0,
+      "ineligible": [],
+      "billed": 20000.0,
+      "shipped": 20000.0,
+      "unit": "KG",
+      "shipped_ratio": 1.0,
+      "transport": [
+        {
+          "doc_no": "BL-ALD-55012",
+          "file": "doc_06.pdf",
+          "quantity": 20000.0,
+          "unit": "KG"
+        }
+      ]
+    },
+    {
+      "file": "doc_03.pdf",
+      "invoice_no": "NT-24018",
+      "counterparty": "Marlowe Apparel Co.",
+      "fx": 1.0,
+      "value_used_usd": 50000.0,
+      "goods": 49500.0,
+      "freight": 500.0,
+      "eligible_base_usd": 50000.0,
+      "eligible_value_usd": 50000.0,
+      "ineligible": [],
+      "billed": 15000.0,
+      "shipped": 15000.0,
+      "unit": "KG",
+      "shipped_ratio": 1.0,
+      "transport": [
+        {
+          "doc_no": "BL-ALD-55087",
+          "file": "doc_07.pdf",
+          "quantity": 15000.0,
+          "unit": "KG"
+        }
+      ]
+    },
+    {
+      "file": "doc_04.pdf",
+      "invoice_no": "NT-24019",
+      "counterparty": "Riverside Garments Ltd",
+      "fx": 1.0,
+      "value_used_usd": 97500.0,
+      "goods": 97500.0,
+      "freight": 0.0,
+      "eligible_base_usd": 97500.0,
+      "eligible_value_usd": 87750.0,
+      "ineligible": [],
+      "billed": 30000.0,
+      "shipped": 27000.0,
+      "unit": "KG",
+      "shipped_ratio": 0.9,
+      "transport": [
+        {
+          "doc_no": "DN-NT-9031",
+          "file": "doc_08.pdf",
+          "quantity": 18000.0,
+          "unit": "KG"
+        },
+        {
+          "doc_no": "DN-NT-9044",
+          "file": "doc_09.pdf",
+          "quantity": 9000.0,
+          "unit": "KG"
+        }
+      ]
+    }
+  ],
+  "concentration": [
+    {
+      "party": "Marlowe Apparel Co.",
+      "share": 57.13,
+      "warning": false,
+      "amount": 116960.0
+    },
+    {
+      "party": "Riverside Garments Ltd",
+      "share": 42.87,
+      "warning": false,
+      "amount": 87750.0
+    }
+  ],
+  "prices": {},
+  "proposed_advance_usd": null,
+  "approved_advance_usd": null
+}

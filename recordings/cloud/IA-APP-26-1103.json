@@ -1,0 +1,2794 @@
+{
+  "docs": [
+    {
+      "case_id": "CASE-003",
+      "file": "doc_01.pdf",
+      "sha": "d6d4bce2f9ebfa344d1f74dfa15aadc595d0499d0f2a09951f79a0001c4fc6a9",
+      "doc_type": "APPLICATION",
+      "type_confidence": 0.98,
+      "fields": {
+        "application_no": {
+          "raw": "IA-APP-26-1103",
+          "source_text": "IA-APP-26-1103",
+          "value": "IA-APP-26-1103",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13780648263728437,
+            0.4773040486537725,
+            0.15249486316837715
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.13780648263728437,
+              0.4773040486537725,
+              0.15249486316837715
+            ]
+          ]
+        },
+        "customer_id": {
+          "raw": "CUST-1001",
+          "source_text": "CUST-1001",
+          "value": "CUST-1001",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.18056742505648665,
+            0.44703565417597363,
+            0.19525580558757943
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.18056742505648665,
+              0.44703565417597363,
+              0.19525580558757943
+            ]
+          ]
+        },
+        "applicant_name": {
+          "raw": "Sunfield Agro Supplies Ltd",
+          "source_text": "Sunfield Agro Supplies Ltd",
+          "value": "Sunfield Agro Supplies Ltd",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2019478962660878,
+            0.5453850842741127,
+            0.2166362767971806
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2019478962660878,
+              0.5453850842741127,
+              0.2166362767971806
+            ]
+          ]
+        },
+        "goods_description": {
+          "raw": "Urea fertiliser and milling wheat",
+          "source_text": "Urea fertiliser and milling wheat",
+          "value": "Urea fertiliser and milling wheat",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2660893098948912,
+            0.5781027263932771,
+            0.28077769042598405
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2660893098948912,
+              0.5781027263932771,
+              0.28077769042598405
+            ]
+          ]
+        },
+        "signatory_name": {
+          "raw": "Mei Tan, Finance Director",
+          "source_text": "Mei Tan, Finance Director",
+          "value": "Mei Tan, Finance Director",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.45537111551349974,
+            0.5411366457175463,
+            0.4700594960445925
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.45537111551349974,
+              0.5411366457175463,
+              0.4700594960445925
+            ]
+          ]
+        },
+        "application_date": {
+          "raw": "20 Nov 2026",
+          "source_text": "20 Nov 2026",
+          "value": "2026-11-20",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.15918695384688553,
+            0.4529472228787157,
+            0.1738753343779783
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.15918695384688553,
+              0.4529472228787157,
+              0.1738753343779783
+            ]
+          ]
+        },
+        "transaction_type": {
+          "raw": "[X] Import / purchase financing [ ] Export / sales financing",
+          "source_text": "[X] Import / purchase financing [ ] Export / sales financing",
+          "value": "IMPORT_PURCHASE",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.22332836747568896,
+            0.7495829229892972,
+            0.23801674800678174
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.22332836747568896,
+              0.7495829229892972,
+              0.23801674800678174
+            ]
+          ]
+        },
+        "counterparties": {
+          "raw": "Greenleaf Fertilisers Co.; Tidewater Grain Traders Ltd",
+          "source_text": "Greenleaf Fertilisers Co.; Tidewater Grain Traders Ltd",
+          "value": [
+            "Greenleaf Fertilisers Co.",
+            "Tidewater Grain Traders Ltd"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2447088386852901,
+            0.7285069355618453,
+            0.25939721921638287
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2447088386852901,
+              0.7285069355618453,
+              0.25939721921638287
+            ]
+          ]
+        },
+        "invoice_numbers": {
+          "raw": "INV 2026/0042, TG-7781",
+          "source_text": "INV 2026/0042, TG-7781",
+          "value": [
+            "INV 2026/0042",
+            "TG-7781"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2874697811044924,
+            0.536147357811626,
+            0.3021581616355852
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2874697811044924,
+              0.536147357811626,
+              0.3021581616355852
+            ]
+          ]
+        },
+        "requested_currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.3088502704385435,
+            0.39913854667207355,
+            0.3235386509696363
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.3088502704385435,
+              0.39913854667207355,
+              0.3235386509696363
+            ]
+          ]
+        },
+        "requested_amount": {
+          "raw": "170,000.00",
+          "source_text": "170,000.00",
+          "value": 170000.0,
+          "page": 1,
+          "bbox": [
+            0.4033416401833488,
+            0.3088502704385435,
+            0.4789973746526067,
+            0.3235386509696363
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.4033416401833488,
+              0.3088502704385435,
+              0.4789973746526067,
+              0.3235386509696363
+            ]
+          ]
+        },
+        "requested_tenor_days": {
+          "raw": "120",
+          "source_text": "120",
+          "value": 120,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.3302307416481447,
+            0.39244078357468654,
+            0.3449191221792375
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.3302307416481447,
+              0.39244078357468654,
+              0.3449191221792375
+            ]
+          ]
+        },
+        "signed": {
+          "raw": "/signed/",
+          "source_text": "/signed/",
+          "value": true,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.4768050176017409,
+            0.4201691377879308,
+            0.49127960212047367
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.4768050176017409,
+              0.4201691377879308,
+              0.49127960212047367
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-003",
+      "file": "doc_02.pdf",
+      "sha": "3e971b849f59b8a13779c9b3d91ff5e896f44cb63a42bbfe73e3019ca017f5af",
+      "doc_type": "INVOICE",
+      "type_confidence": 0.98,
+      "fields": {
+        "invoice_no": {
+          "raw": "INV 2026/0042",
+          "source_text": "INV 2026/0042",
+          "value": "INV 2026/0042",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7638750968292304,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.13404674672647057,
+              0.7638750968292304,
+              0.14873513631978838
+            ]
+          ]
+        },
+        "invoice_date": {
+          "raw": "14 Sep 2026",
+          "source_text": "14 Sep 2026",
+          "value": "2026-09-14",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7487560487829636,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.15542721793607173,
+              0.7487560487829636,
+              0.1701155984671645
+            ]
+          ]
+        },
+        "seller": {
+          "raw": "Greenleaf Fertilisers Co.",
+          "source_text": "Greenleaf Fertilisers Co.",
+          "value": "Greenleaf Fertilisers Co.",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.28009365328291463,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.06381401809487092,
+              0.28009365328291463,
+              0.0785344743713752
+            ]
+          ]
+        },
+        "buyer": {
+          "raw": "Sunfield Agro Supplies Ltd",
+          "source_text": "Sunfield Agro Supplies Ltd",
+          "value": "Sunfield Agro Supplies Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.2993704241620138,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.14479044039658617,
+              0.2993704241620138,
+              0.15951089214197794
+            ]
+          ]
+        },
+        "lines": {
+          "raw": "1     Granular urea fertiliser 46% N, bagged                     150          MT             410.00          61,500.00",
+          "source_text": "1     Granular urea fertiliser 46% N, bagged                     150          MT             410.00          61,500.00",
+          "value": [
+            {
+              "description": "Granular urea fertiliser 46% N, bagged",
+              "qty": 150.0,
+              "unit": "MT",
+              "unit_price": 410.0,
+              "amount": 61500.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.30410840683039475,
+            0.8946828128180113,
+            0.31879678736148753
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Granular urea fertiliser 46% N, bagged                     150          MT             410.00          61,500.00",
+              "bbox": [
+                0.10531745633008117,
+                0.30410840683039475,
+                0.8946828128180113,
+                0.31879678736148753
+              ],
+              "boxes": [
+                [
+                  0.10531745633008117,
+                  0.30410840683039475,
+                  0.8946828128180113,
+                  0.31879678736148753
+                ]
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6716667546738208,
+            0.37840436981939785,
+            0.7136523703744337,
+            0.39312483062701464
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6716667546738208,
+              0.37840436981939785,
+              0.7136523703744337,
+              0.39312483062701464
+            ]
+          ]
+        },
+        "po_ref": {
+          "raw": "PO-SF-0871",
+          "source_text": "PO-SF-0871",
+          "value": "PO-SF-0871",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.7478791386645846,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.17680768914567288,
+              0.7478791386645846,
+              0.19149606967676566
+            ]
+          ]
+        },
+        "incoterm": {
+          "raw": "CFR Port Aldor",
+          "source_text": "CFR Port Aldor",
+          "value": "CFR Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7655079798564441,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.198188160355274,
+              0.7655079798564441,
+              0.21287654088636682
+            ]
+          ]
+        },
+        "payment_terms_days": {
+          "raw": "90",
+          "source_text": "90",
+          "value": 90,
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.21956863156487516,
+            0.679828298896903,
+            0.23425701209596794
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.21956863156487516,
+              0.679828298896903,
+              0.23425701209596794
+            ]
+          ]
+        },
+        "due_date": {
+          "raw": "13 Dec 2026",
+          "source_text": "13 Dec 2026",
+          "value": "2026-12-13",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.24094910277447631,
+            0.7487409252234827,
+            0.25563748330556907
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.24094910277447631,
+              0.7487409252234827,
+              0.25563748330556907
+            ]
+          ]
+        },
+        "stated_total": {
+          "raw": "61,500.00",
+          "source_text": "61,500.00",
+          "value": 61500.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.37835093894075783,
+            0.8386781701415822,
+            0.3930393194718506
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.37835093894075783,
+              0.8386781701415822,
+              0.3930393194718506
+            ]
+          ]
+        },
+        "stated_subtotal": {
+          "raw": "61,500.00",
+          "source_text": "61,500.00",
+          "value": 61500.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.3355899965215556,
+            0.8386781701415822,
+            0.35027837705264836
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.3355899965215556,
+              0.8386781701415822,
+              0.35027837705264836
+            ]
+          ]
+        },
+        "tax": {
+          "raw": "0.00",
+          "source_text": "0.00",
+          "value": 0.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.3569704677311567,
+            0.8008503029069532,
+            0.3716588482622495
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.3569704677311567,
+              0.8008503029069532,
+              0.3716588482622495
+            ]
+          ]
+        },
+        "seller_country": {
+          "raw": "Brevonia",
+          "source_text": "Brevonia",
+          "value": "Brevonia",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.09226785950680326,
+            0.16497721981811742,
+            0.10695624910012105
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.09226785950680326,
+              0.16497721981811742,
+              0.10695624910012105
+            ]
+          ]
+        },
+        "buyer_country": {
+          "raw": "Aldoria",
+          "source_text": "Aldoria",
+          "value": "Aldoria",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.17324427727740602,
+            0.15236793928429165,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.17324427727740602,
+              0.15236793928429165,
+              0.1879326578084988
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-003",
+      "file": "doc_03.pdf",
+      "sha": "c5b53656baccae71d466eee637ac7fc10cf636b8f7fb1d37dbd353a23be9b4db",
+      "doc_type": "INVOICE",
+      "type_confidence": 0.98,
+      "fields": {
+        "invoice_no": {
+          "raw": "TG-7781",
+          "source_text": "TG-7781",
+          "value": "TG-7781",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.722675701156414,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.13404674672647057,
+              0.722675701156414,
+              0.14873513631978838
+            ]
+          ]
+        },
+        "invoice_date": {
+          "raw": "10 Nov 2026",
+          "source_text": "10 Nov 2026",
+          "value": "2026-11-10",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7487409252234827,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.15542721793607173,
+              0.7487409252234827,
+              0.1701155984671645
+            ]
+          ]
+        },
+        "seller": {
+          "raw": "Tidewater Grain Traders Ltd",
+          "source_text": "Tidewater Grain Traders Ltd",
+          "value": "Tidewater Grain Traders Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.30696016967095746,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.06381401809487092,
+              0.30696016967095746,
+              0.0785344743713752
+            ]
+          ]
+        },
+        "buyer": {
+          "raw": "Sunfield Agro Supplies Ltd",
+          "source_text": "Sunfield Agro Supplies Ltd",
+          "value": "Sunfield Agro Supplies Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.2993704241620138,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.14479044039658617,
+              0.2993704241620138,
+              0.15951089214197794
+            ]
+          ]
+        },
+        "lines": {
+          "raw": "1     Milling wheat, protein 12.5%                               400          MT             395.00          158,000.00",
+          "source_text": "1     Milling wheat, protein 12.5%                               400          MT             395.00          158,000.00",
+          "value": [
+            {
+              "description": "Milling wheat, protein 12.5%",
+              "qty": 400.0,
+              "unit": "MT",
+              "unit_price": 395.0,
+              "amount": 158000.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.30410840683039475,
+            0.8946828128180113,
+            0.31879678736148753
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Milling wheat, protein 12.5%                               400          MT             395.00          158,000.00",
+              "bbox": [
+                0.10531745633008117,
+                0.30410840683039475,
+                0.8946828128180113,
+                0.31879678736148753
+              ],
+              "boxes": [
+                [
+                  0.10531745633008117,
+                  0.30410840683039475,
+                  0.8946828128180113,
+                  0.31879678736148753
+                ]
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6716667546738208,
+            0.37840436981939785,
+            0.7136523703744337,
+            0.39312483062701464
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6716667546738208,
+              0.37840436981939785,
+              0.7136523703744337,
+              0.39312483062701464
+            ]
+          ]
+        },
+        "po_ref": {
+          "raw": "PO-SF-0934",
+          "source_text": "PO-SF-0934",
+          "value": "PO-SF-0934",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.7478791386645846,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.17680768914567288,
+              0.7478791386645846,
+              0.19149606967676566
+            ]
+          ]
+        },
+        "incoterm": {
+          "raw": "CFR Port Aldor",
+          "source_text": "CFR Port Aldor",
+          "value": "CFR Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7655079798564441,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.198188160355274,
+              0.7655079798564441,
+              0.21287654088636682
+            ]
+          ]
+        },
+        "payment_terms_days": {
+          "raw": "90",
+          "source_text": "90",
+          "value": 90,
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.21956863156487516,
+            0.679828298896903,
+            0.23425701209596794
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.21956863156487516,
+              0.679828298896903,
+              0.23425701209596794
+            ]
+          ]
+        },
+        "due_date": {
+          "raw": "08 Feb 2027",
+          "source_text": "08 Feb 2027",
+          "value": "2027-02-08",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.24094910277447631,
+            0.7479093857835465,
+            0.25563748330556907
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.24094910277447631,
+              0.7479093857835465,
+              0.25563748330556907
+            ]
+          ]
+        },
+        "stated_total": {
+          "raw": "158,000.00",
+          "source_text": "158,000.00",
+          "value": 158000.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.37835093894075783,
+            0.8470843571641327,
+            0.3930393194718506
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.37835093894075783,
+              0.8470843571641327,
+              0.3930393194718506
+            ]
+          ]
+        },
+        "stated_subtotal": {
+          "raw": "158,000.00",
+          "source_text": "158,000.00",
+          "value": 158000.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.3355899965215556,
+            0.8470843571641327,
+            0.35027837705264836
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.3355899965215556,
+              0.8470843571641327,
+              0.35027837705264836
+            ]
+          ]
+        },
+        "tax": {
+          "raw": "0.00",
+          "source_text": "0.00",
+          "value": 0.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.3569704677311567,
+            0.8008503029069532,
+            0.3716588482622495
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.3569704677311567,
+              0.8008503029069532,
+              0.3716588482622495
+            ]
+          ]
+        },
+        "seller_country": {
+          "raw": "Cassmere",
+          "source_text": "Cassmere",
+          "value": "Cassmere",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.09226785950680326,
+            0.17419984835427477,
+            0.10695624910012105
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.09226785950680326,
+              0.17419984835427477,
+              0.10695624910012105
+            ]
+          ]
+        },
+        "buyer_country": {
+          "raw": "Aldoria",
+          "source_text": "Aldoria",
+          "value": "Aldoria",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.17324427727740602,
+            0.15236793928429165,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.17324427727740602,
+              0.15236793928429165,
+              0.1879326578084988
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-003",
+      "file": "doc_04.pdf",
+      "sha": "8c87945ab13e00566a7dc47f8f76929549592976b7f3a6b141815b9057535ad1",
+      "doc_type": "PURCHASE_ORDER",
+      "type_confidence": 0.98,
+      "fields": {
+        "po_no": {
+          "raw": "PO-SF-0871",
+          "source_text": "PO-SF-0871",
+          "value": "PO-SF-0871",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7478791386645846,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.13404674672647057,
+              0.7478791386645846,
+              0.14873513631978838
+            ]
+          ]
+        },
+        "po_date": {
+          "raw": "28 Aug 2026",
+          "source_text": "28 Aug 2026",
+          "value": "2026-08-28",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7487560487829636,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.15542721793607173,
+              0.7487560487829636,
+              0.1701155984671645
+            ]
+          ]
+        },
+        "buyer": {
+          "raw": "Sunfield Agro Supplies Ltd",
+          "source_text": "Sunfield Agro Supplies Ltd",
+          "value": "Sunfield Agro Supplies Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.2993704241620138,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.06381401809487092,
+              0.2993704241620138,
+              0.0785344743713752
+            ]
+          ]
+        },
+        "seller": {
+          "raw": "Greenleaf Fertilisers Co.",
+          "source_text": "Greenleaf Fertilisers Co.",
+          "value": "Greenleaf Fertilisers Co.",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.28009365328291463,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.14479044039658617,
+              0.28009365328291463,
+              0.15951089214197794
+            ]
+          ]
+        },
+        "lines": {
+          "raw": "1     Granular urea fertiliser, bagged                           150            MT             410.00         61,500.00",
+          "source_text": "1     Granular urea fertiliser, bagged                           150            MT             410.00         61,500.00",
+          "value": [
+            {
+              "description": "Granular urea fertiliser, bagged",
+              "qty": 150.0,
+              "unit": "MT",
+              "unit_price": 410.0,
+              "amount": 61500.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.26134744628674245,
+            0.8946828128180113,
+            0.27603582681783523
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Granular urea fertiliser, bagged                           150            MT             410.00         61,500.00",
+              "bbox": [
+                0.10531745633008117,
+                0.26134744628674245,
+                0.8946828128180113,
+                0.27603582681783523
+              ],
+              "boxes": [
+                [
+                  0.10531745633008117,
+                  0.26134744628674245,
+                  0.8946828128180113,
+                  0.27603582681783523
+                ]
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.6949322233836888,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.17680768914567288,
+              0.6949322233836888,
+              0.19149606967676566
+            ]
+          ]
+        },
+        "total": {
+          "raw": "61,500.00",
+          "source_text": "61,500.00",
+          "value": 61500.0,
+          "page": 1,
+          "bbox": [
+            0.2105976164244932,
+            0.2892359362605142,
+            0.2853192788471644,
+            0.30559200181070506
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.2105976164244932,
+              0.2892359362605142,
+              0.2853192788471644,
+              0.30559200181070506
+            ]
+          ]
+        },
+        "delivery_terms": {
+          "raw": "CFR Port Aldor",
+          "source_text": "CFR Port Aldor",
+          "value": "CFR Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7655079798564441,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.198188160355274,
+              0.7655079798564441,
+              0.21287654088636682
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-003",
+      "file": "doc_05.pdf",
+      "sha": "c19b5671aeee9b429267c3ca805427b77d2ee2429fde23f1132115ae9551f908",
+      "doc_type": "PURCHASE_ORDER",
+      "type_confidence": 0.98,
+      "fields": {
+        "po_no": {
+          "raw": "PO-SF-0934",
+          "source_text": "PO-SF-0934",
+          "value": "PO-SF-0934",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7478791386645846,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.13404674672647057,
+              0.7478791386645846,
+              0.14873513631978838
+            ]
+          ]
+        },
+        "po_date": {
+          "raw": "25 Oct 2026",
+          "source_text": "25 Oct 2026",
+          "value": "2026-10-25",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7453845203447761,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.15542721793607173,
+              0.7453845203447761,
+              0.1701155984671645
+            ]
+          ]
+        },
+        "buyer": {
+          "raw": "Sunfield Agro Supplies Ltd",
+          "source_text": "Sunfield Agro Supplies Ltd",
+          "value": "Sunfield Agro Supplies Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.2993704241620138,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.06381401809487092,
+              0.2993704241620138,
+              0.0785344743713752
+            ]
+          ]
+        },
+        "seller": {
+          "raw": "Tidewater Grain Traders Ltd",
+          "source_text": "Tidewater Grain Traders Ltd",
+          "value": "Tidewater Grain Traders Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.30696016967095746,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.14479044039658617,
+              0.30696016967095746,
+              0.15951089214197794
+            ]
+          ]
+        },
+        "lines": {
+          "raw": "1     Milling wheat                                              400            MT             395.00        158,000.00",
+          "source_text": "1     Milling wheat                                              400            MT             395.00        158,000.00",
+          "value": [
+            {
+              "description": "Milling wheat",
+              "qty": 400.0,
+              "unit": "MT",
+              "unit_price": 395.0,
+              "amount": 158000.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.26134744628674245,
+            0.8946828128180113,
+            0.27603582681783523
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Milling wheat                                              400            MT             395.00        158,000.00",
+              "bbox": [
+                0.10531745633008117,
+                0.26134744628674245,
+                0.8946828128180113,
+                0.27603582681783523
+              ],
+              "boxes": [
+                [
+                  0.10531745633008117,
+                  0.26134744628674245,
+                  0.8946828128180113,
+                  0.27603582681783523
+                ]
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.6949322233836888,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.17680768914567288,
+              0.6949322233836888,
+              0.19149606967676566
+            ]
+          ]
+        },
+        "total": {
+          "raw": "158,000.00",
+          "source_text": "158,000.00",
+          "value": 158000.0,
+          "page": 1,
+          "bbox": [
+            0.2105976164244932,
+            0.2892359362605142,
+            0.2946594866499983,
+            0.30559200181070506
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.2105976164244932,
+              0.2892359362605142,
+              0.2946594866499983,
+              0.30559200181070506
+            ]
+          ]
+        },
+        "delivery_terms": {
+          "raw": "CFR Port Aldor",
+          "source_text": "CFR Port Aldor",
+          "value": "CFR Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7655079798564441,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.198188160355274,
+              0.7655079798564441,
+              0.21287654088636682
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-003",
+      "file": "doc_06.pdf",
+      "sha": "12a5133b1413c37fb6b10990199acfacb482ac0f334d873f6ea94b04ab0fb820",
+      "doc_type": "TRANSPORT_DOCUMENT",
+      "type_confidence": 0.98,
+      "fields": {
+        "doc_no": {
+          "raw": "BL-BRV-771904",
+          "source_text": "BL-BRV-771904",
+          "value": "BL-BRV-771904",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13048333485820374,
+            0.4773040486537725,
+            0.14517172445152152
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.13048333485820374,
+              0.4773040486537725,
+              0.14517172445152152
+            ]
+          ]
+        },
+        "shipper": {
+          "raw": "Greenleaf Fertilisers Co.",
+          "source_text": "Greenleaf Fertilisers Co.",
+          "value": "Greenleaf Fertilisers Co.",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.15186380606780486,
+            0.5310522562556425,
+            0.16655218659889764
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.15186380606780486,
+              0.5310522562556425,
+              0.16655218659889764
+            ]
+          ]
+        },
+        "consignee": {
+          "raw": "Sunfield Agro Supplies Ltd",
+          "source_text": "Sunfield Agro Supplies Ltd",
+          "value": "Sunfield Agro Supplies Ltd",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.17324427727740602,
+            0.5453850842741127,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.17324427727740602,
+              0.5453850842741127,
+              0.1879326578084988
+            ]
+          ]
+        },
+        "port_of_loading": {
+          "raw": "Brevon Harbour",
+          "source_text": "Brevon Harbour",
+          "value": "Brevon Harbour",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2160052196966083,
+            0.4739325202155851,
+            0.23069360022770108
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2160052196966083,
+              0.4739325202155851,
+              0.23069360022770108
+            ]
+          ]
+        },
+        "port_of_discharge": {
+          "raw": "Port Aldor",
+          "source_text": "Port Aldor",
+          "value": "Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.23738569090620945,
+            0.4344415228347805,
+            0.25207407143730226
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.23738569090620945,
+              0.4344415228347805,
+              0.25207407143730226
+            ]
+          ]
+        },
+        "vessel": {
+          "raw": "MV Coral Meridian",
+          "source_text": "MV Coral Meridian",
+          "value": "MV Coral Meridian",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.19462474848700717,
+            0.49239279831477406,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.19462474848700717,
+              0.49239279831477406,
+              0.20931312901809995
+            ]
+          ]
+        },
+        "goods_description": {
+          "raw": "Urea fertiliser, 3,000 bags",
+          "source_text": "Urea fertiliser, 3,000 bags",
+          "value": "Urea fertiliser, 3,000 bags",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.30152710453501286,
+            0.5403201785707877,
+            0.3162155031905557
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.30152710453501286,
+              0.5403201785707877,
+              0.3162155031905557
+            ]
+          ]
+        },
+        "doc_kind": {
+          "raw": "BILL OF LADING",
+          "source_text": "BILL OF LADING",
+          "value": "BILL OF LADING",
+          "page": 1,
+          "bbox": [
+            0.5576983275393866,
+            0.06331513807713506,
+            0.7592856860892474,
+            0.08784923640242137
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.5576983275393866,
+              0.06331513807713506,
+              0.7592856860892474,
+              0.08784923640242137
+            ]
+          ]
+        },
+        "shipment_date": {
+          "raw": "18 Sep 2026",
+          "source_text": "18 Sep 2026",
+          "value": "2026-09-18",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2587661621158106,
+            0.45296234643819666,
+            0.2734545426469034
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2587661621158106,
+              0.45296234643819666,
+              0.2734545426469034
+            ]
+          ]
+        },
+        "invoice_refs": {
+          "raw": "INV 2026/0042",
+          "source_text": "INV 2026/0042",
+          "value": [
+            "INV 2026/0042"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.28014663332541173,
+            0.4680813944844635,
+            0.2948350138565045
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.28014663332541173,
+              0.4680813944844635,
+              0.2948350138565045
+            ]
+          ]
+        },
+        "quantity": {
+          "raw": "150",
+          "source_text": "150",
+          "value": 150.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.32290759386906404,
+            0.39244078357468654,
+            0.3375959744001568
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.32290759386906404,
+              0.39244078357468654,
+              0.3375959744001568
+            ]
+          ]
+        },
+        "unit": {
+          "raw": "MT",
+          "source_text": "MT",
+          "value": "MT",
+          "page": 1,
+          "bbox": [
+            0.3966439027191135,
+            0.32290759386906404,
+            0.41847578615594494,
+            0.3375959744001568
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.3966439027191135,
+              0.32290759386906404,
+              0.41847578615594494,
+              0.3375959744001568
+            ]
+          ]
+        },
+        "gross_weight_kg": {
+          "raw": "150,600",
+          "source_text": "150,600",
+          "value": 150600.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.34428806507866516,
+            0.421862463786765,
+            0.358976445609758
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.34428806507866516,
+              0.421862463786765,
+              0.358976445609758
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-003",
+      "file": "doc_07.pdf",
+      "sha": "e8b5136f1c9f3fc790672acd520f12b24f326536d4c7e8bd3139787fd1a61184",
+      "doc_type": "TRANSPORT_DOCUMENT",
+      "type_confidence": 0.98,
+      "fields": {
+        "doc_no": {
+          "raw": "BL-CAS-20211",
+          "source_text": "BL-CAS-20211",
+          "value": "BL-CAS-20211",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13048333485820374,
+            0.468897861631222,
+            0.14517172445152152
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.13048333485820374,
+              0.468897861631222,
+              0.14517172445152152
+            ]
+          ]
+        },
+        "shipper": {
+          "raw": "Tidewater Grain Traders Ltd",
+          "source_text": "Tidewater Grain Traders Ltd",
+          "value": "Tidewater Grain Traders Ltd",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.15186380606780486,
+            0.556270817323294,
+            0.16655218659889764
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.15186380606780486,
+              0.556270817323294,
+              0.16655218659889764
+            ]
+          ]
+        },
+        "consignee": {
+          "raw": "Sunfield Agro Supplies Ltd",
+          "source_text": "Sunfield Agro Supplies Ltd",
+          "value": "Sunfield Agro Supplies Ltd",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.17324427727740602,
+            0.5453850842741127,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.17324427727740602,
+              0.5453850842741127,
+              0.1879326578084988
+            ]
+          ]
+        },
+        "port_of_loading": {
+          "raw": "Cassport",
+          "source_text": "Cassport",
+          "value": "Cassport",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2160052196966083,
+            0.42771353825158326,
+            0.23069360022770108
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2160052196966083,
+              0.42771353825158326,
+              0.23069360022770108
+            ]
+          ]
+        },
+        "port_of_discharge": {
+          "raw": "Port Aldor",
+          "source_text": "Port Aldor",
+          "value": "Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.23738569090620945,
+            0.4344415228347805,
+            0.25207407143730226
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.23738569090620945,
+              0.4344415228347805,
+              0.25207407143730226
+            ]
+          ]
+        },
+        "vessel": {
+          "raw": "MV Northern Plain",
+          "source_text": "MV Northern Plain",
+          "value": "MV Northern Plain",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.19462474848700717,
+            0.4907297194349018,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.19462474848700717,
+              0.4907297194349018,
+              0.20931312901809995
+            ]
+          ]
+        },
+        "goods_description": {
+          "raw": "Milling wheat in bulk",
+          "source_text": "Milling wheat in bulk",
+          "value": "Milling wheat in bulk",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.30152710453501286,
+            0.5024923626024621,
+            0.3162155031905557
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.30152710453501286,
+              0.5024923626024621,
+              0.3162155031905557
+            ]
+          ]
+        },
+        "doc_kind": {
+          "raw": "BILL OF LADING",
+          "source_text": "BILL OF LADING",
+          "value": "BILL OF LADING",
+          "page": 1,
+          "bbox": [
+            0.5576983275393866,
+            0.06331513807713506,
+            0.7592856860892474,
+            0.08784923640242137
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.5576983275393866,
+              0.06331513807713506,
+              0.7592856860892474,
+              0.08784923640242137
+            ]
+          ]
+        },
+        "shipment_date": {
+          "raw": "12 Nov 2026",
+          "source_text": "12 Nov 2026",
+          "value": "2026-11-12",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2587661621158106,
+            0.4529472228787157,
+            0.2734545426469034
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2587661621158106,
+              0.4529472228787157,
+              0.2734545426469034
+            ]
+          ]
+        },
+        "invoice_refs": {
+          "raw": "TG-7781",
+          "source_text": "TG-7781",
+          "value": [
+            "TG-7781"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.28014663332541173,
+            0.42688199881164707,
+            0.2948350138565045
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.28014663332541173,
+              0.42688199881164707,
+              0.2948350138565045
+            ]
+          ]
+        },
+        "quantity": {
+          "raw": "400",
+          "source_text": "400",
+          "value": 400.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.32290759386906404,
+            0.39244078357468654,
+            0.3375959744001568
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.32290759386906404,
+              0.39244078357468654,
+              0.3375959744001568
+            ]
+          ]
+        },
+        "unit": {
+          "raw": "MT",
+          "source_text": "MT",
+          "value": "MT",
+          "page": 1,
+          "bbox": [
+            0.3966439027191135,
+            0.32290759386906404,
+            0.41847578615594494,
+            0.3375959744001568
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.3966439027191135,
+              0.32290759386906404,
+              0.41847578615594494,
+              0.3375959744001568
+            ]
+          ]
+        },
+        "gross_weight_kg": {
+          "raw": "400,900",
+          "source_text": "400,900",
+          "value": 400900.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.34428806507866516,
+            0.421862463786765,
+            0.358976445609758
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.34428806507866516,
+              0.421862463786765,
+              0.358976445609758
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    }
+  ],
+  "full": true,
+  "batches": [
+    {
+      "data": {
+        "documents": [
+          {
+            "index": 1,
+            "doc_type": "APPLICATION",
+            "title": "Invoice Advance - Financing Request Form",
+            "identifier": "IA-APP-26-1103",
+            "amount": "170,000.00",
+            "seller": "",
+            "buyer": "Sunfield Agro Supplies Ltd",
+            "file": "doc_01.pdf",
+            "sha": "d6d4bce2f9ebfa344d1f74dfa15aadc595d0499d0f2a09951f79a0001c4fc6a9"
+          },
+          {
+            "index": 2,
+            "doc_type": "INVOICE",
+            "title": "COMMERCIAL INVOICE",
+            "identifier": "INV 2026/0042",
+            "amount": "61,500.00",
+            "seller": "Greenleaf Fertilisers Co.",
+            "buyer": "Sunfield Agro Supplies Ltd",
+            "file": "doc_02.pdf",
+            "sha": "3e971b849f59b8a13779c9b3d91ff5e896f44cb63a42bbfe73e3019ca017f5af"
+          },
+          {
+            "index": 3,
+            "doc_type": "INVOICE",
+            "title": "COMMERCIAL INVOICE",
+            "identifier": "TG-7781",
+            "amount": "158,000.00",
+            "seller": "Tidewater Grain Traders Ltd",
+            "buyer": "Sunfield Agro Supplies Ltd",
+            "file": "doc_03.pdf",
+            "sha": "c5b53656baccae71d466eee637ac7fc10cf636b8f7fb1d37dbd353a23be9b4db"
+          },
+          {
+            "index": 4,
+            "doc_type": "PURCHASE_ORDER",
+            "title": "PURCHASE ORDER",
+            "identifier": "PO-SF-0871",
+            "amount": "61,500.00",
+            "seller": "Greenleaf Fertilisers Co.",
+            "buyer": "Sunfield Agro Supplies Ltd",
+            "file": "doc_04.pdf",
+            "sha": "8c87945ab13e00566a7dc47f8f76929549592976b7f3a6b141815b9057535ad1"
+          },
+          {
+            "index": 5,
+            "doc_type": "PURCHASE_ORDER",
+            "title": "PURCHASE ORDER",
+            "identifier": "PO-SF-0934",
+            "amount": "158,000.00",
+            "seller": "Tidewater Grain Traders Ltd",
+            "buyer": "Sunfield Agro Supplies Ltd",
+            "file": "doc_05.pdf",
+            "sha": "c19b5671aeee9b429267c3ca805427b77d2ee2429fde23f1132115ae9551f908"
+          },
+          {
+            "index": 6,
+            "doc_type": "TRANSPORT_DOCUMENT",
+            "title": "BILL OF LADING",
+            "identifier": "BL-BRV-771904",
+            "amount": "150",
+            "seller": "Greenleaf Fertilisers Co.",
+            "buyer": "Sunfield Agro Supplies Ltd",
+            "file": "doc_06.pdf",
+            "sha": "12a5133b1413c37fb6b10990199acfacb482ac0f334d873f6ea94b04ab0fb820"
+          },
+          {
+            "index": 7,
+            "doc_type": "TRANSPORT_DOCUMENT",
+            "title": "BILL OF LADING",
+            "identifier": "BL-CAS-20211",
+            "amount": "400",
+            "seller": "Tidewater Grain Traders Ltd",
+            "buyer": "Sunfield Agro Supplies Ltd",
+            "file": "doc_07.pdf",
+            "sha": "e8b5136f1c9f3fc790672acd520f12b24f326536d4c7e8bd3139787fd1a61184"
+          }
+        ]
+      },
+      "usage": {
+        "input": 2211,
+        "output": 516
+      },
+      "mode": "cloud",
+      "provider": "bailian",
+      "id": "qwen3.7-plus",
+      "reasoning": "off",
+      "elapsed_ms": 10032
+    }
+  ],
+  "recommendation": {
+    "data": {
+      "summary": "Application IA-APP-26-1103 for Sunfield Agro Supplies Ltd is capped at USD 126,400 (eligible × margin) against a requested USD 170,000. Critical blocking finding: Invoice INV 2026/0042 (USD 61,500) is already financed under IA-2026-0815 (Rule D01). Major findings include a 41% wheat price deviation above benchmark (Rule P01) and medium country risk for Cassmere origin (Rule T10). The route requires L1 → L2 → L3 approval. Next human action: Verify duplicate financing status of INV 2026/0042, justify wheat pricing deviation, and assess country risk exposure before proceeding."
+    },
+    "usage": {
+      "input": 1631,
+      "output": 193
+    },
+    "mode": "cloud",
+    "provider": "bailian",
+    "id": "qwen3.7-plus",
+    "reasoning": "off",
+    "elapsed_ms": 11474
+  },
+  "result": {
+    "application_no": "IA-APP-26-1103",
+    "customer": "Sunfield Agro Supplies Ltd",
+    "special_instructions": [
+      "Agricultural inputs and grain only"
+    ],
+    "advance_usd": 126400,
+    "advance_before_rounding_usd": 126400.0,
+    "binding_cap": "eligible × margin",
+    "caps": {
+      "requested amount": 170000.0,
+      "eligible × margin": 126400.0,
+      "available limit": 380000.0
+    },
+    "eligible_value_usd": 158000.0,
+    "tenor_days": 120,
+    "maturity_date": "2027-03-20",
+    "utilisation": 0.4928,
+    "risk_score": 65,
+    "risk_band": "HIGH",
+    "route": "L1 -> L2 -> L3",
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "flags": [
+      {
+        "id": "D01:INV 2026/0042:Already financed in IA-2026-0815",
+        "rule": "D01",
+        "severity": "CRITICAL",
+        "detail": "Already financed in IA-2026-0815",
+        "invoice": "INV 2026/0042",
+        "points": 40
+      },
+      {
+        "id": "P01::GRAIN-WHEAT 395.00 vs 280.0 (41.07%)",
+        "rule": "P01",
+        "severity": "MAJOR",
+        "detail": "GRAIN-WHEAT 395.00 vs 280.0 (41.07%)",
+        "invoice": "",
+        "points": 15
+      },
+      {
+        "id": "T10::Country risk MEDIUM",
+        "rule": "T10",
+        "severity": "MAJOR",
+        "detail": "Country risk MEDIUM",
+        "invoice": "",
+        "points": 10
+      }
+    ],
+    "invoices": [
+      {
+        "file": "doc_02.pdf",
+        "invoice_no": "INV 2026/0042",
+        "counterparty": "Greenleaf Fertilisers Co.",
+        "fx": 1.0,
+        "value_used_usd": 61500.0,
+        "goods": 61500.0,
+        "freight": 0.0,
+        "eligible_base_usd": 61500.0,
+        "eligible_value_usd": 0.0,
+        "ineligible": [
+          "D01"
+        ],
+        "billed": 150.0,
+        "shipped": 150.0,
+        "unit": "MT",
+        "shipped_ratio": 1.0,
+        "transport": [
+          {
+            "doc_no": "BL-BRV-771904",
+            "file": "doc_06.pdf",
+            "quantity": 150.0,
+            "unit": "MT"
+          }
+        ]
+      },
+      {
+        "file": "doc_03.pdf",
+        "invoice_no": "TG-7781",
+        "counterparty": "Tidewater Grain Traders Ltd",
+        "fx": 1.0,
+        "value_used_usd": 158000.0,
+        "goods": 158000.0,
+        "freight": 0.0,
+        "eligible_base_usd": 158000.0,
+        "eligible_value_usd": 158000.0,
+        "ineligible": [],
+        "billed": 400.0,
+        "shipped": 400.0,
+        "unit": "MT",
+        "shipped_ratio": 1.0,
+        "transport": [
+          {
+            "doc_no": "BL-CAS-20211",
+            "file": "doc_07.pdf",
+            "quantity": 400.0,
+            "unit": "MT"
+          }
+        ]
+      }
+    ],
+    "concentration": [
+      {
+        "party": "Tidewater Grain Traders Ltd",
+        "share": 100.0,
+        "warning": true,
+        "amount": 158000.0
+      },
+      {
+        "party": "Greenleaf Fertilisers Co.",
+        "share": 0.0,
+        "warning": false,
+        "amount": 0.0
+      }
+    ],
+    "prices": {
+      "FERT-UREA": 410.0,
+      "GRAIN-WHEAT": 395.0
+    },
+    "proposed_advance_usd": null,
+    "approved_advance_usd": null
+  },
+  "live": {
+    "timeline": [
+      {
+        "stage": "read",
+        "detail": "7 files · PDF text and image OCR",
+        "ms": 3
+      },
+      {
+        "stage": "classify",
+        "detail": "7 file(s) · text · index_documents",
+        "ms": 136
+      },
+      {
+        "stage": "extract",
+        "detail": "7 files indexed by qwen3.7-plus",
+        "ms": 10168
+      },
+      {
+        "stage": "trade",
+        "detail": "85 fields · 2 invoice(s)",
+        "ms": 10341
+      },
+      {
+        "stage": "risk",
+        "detail": "Country, pricing and watchlist checks",
+        "ms": 10342
+      },
+      {
+        "stage": "finance",
+        "detail": "3 findings before financing · Example policy",
+        "ms": 10342
+      },
+      {
+        "stage": "recommend",
+        "detail": "USD 126,400 · HIGH risk · L1 -> L2 -> L3",
+        "ms": 10342
+      },
+      {
+        "stage": "recommend",
+        "detail": "Risk Review · D01, P01",
+        "ms": 20400
+      },
+      {
+        "stage": "recommend",
+        "detail": "Compliance Review · T10",
+        "ms": 20400
+      },
+      {
+        "stage": "save",
+        "detail": "IA-APP-26-1103 · qwen3.7-plus · saving review",
+        "ms": 31875
+      }
+    ],
+    "investigations": [
+      {
+        "role": "risk_review",
+        "rules": [
+          "D01",
+          "P01"
+        ],
+        "model": "qwen3.7-plus",
+        "elapsed": 6913,
+        "usage": {
+          "input": 1712,
+          "output": 110
+        },
+        "summary": "Invoice INV 2026/0042 already financed in IA-2026-0815 per registry. Wheat price $395 exceeds $280 benchmark by 41%. Verify duplicate financing and justify wheat pricing deviation.",
+        "sources": [
+          "invoice_registry.json",
+          "price_benchmarks.json",
+          "doc_02.pdf",
+          "doc_03.pdf"
+        ]
+      },
+      {
+        "role": "compliance_review",
+        "rules": [
+          "T10"
+        ],
+        "model": "qwen3.7-plus",
+        "elapsed": 10057,
+        "usage": {
+          "input": 1339,
+          "output": 76
+        },
+        "summary": "Shipment from Cassport, Cassmere (MEDIUM risk) to Port Aldor. Review country risk exposure for Cassmere origin and verify seller details against screening lists.",
+        "sources": [
+          "doc_07.pdf",
+          "country_risk.json"
+        ]
+      }
+    ],
+    "usage": {
+      "input": 1631,
+      "output": 193
+    },
+    "recommendation_ms": 11474,
+    "summary": "Application IA-APP-26-1103 for Sunfield Agro Supplies Ltd is capped at USD 126,400 (eligible × margin) against a requested USD 170,000. Critical blocking finding: Invoice INV 2026/0042 (USD 61,500) is already financed under IA-2026-0815 (Rule D01). Major findings include a 41% wheat price deviation above benchmark (Rule P01) and medium country risk for Cassmere origin (Rule T10). The route requires L1 → L2 → L3 approval. Next human action: Verify duplicate financing status of INV 2026/0042, justify wheat pricing deviation, and assess country risk exposure before proceeding.",
+    "model": "qwen3.7-plus",
+    "elapsed": 10032
+  }
+}

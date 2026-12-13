@@ -1,0 +1,58 @@
+[
+  {
+    "commodity_code": "FERT-UREA",
+    "description": "Urea fertiliser (granular)",
+    "unit": "MT",
+    "benchmark_usd": 420.0,
+    "keywords": [
+      "urea",
+      "fertiliser",
+      "fertilizer",
+      "granular urea"
+    ]
+  },
+  {
+    "commodity_code": "GRAIN-WHEAT",
+    "description": "Milling wheat",
+    "unit": "MT",
+    "benchmark_usd": 280.0,
+    "keywords": [
+      "wheat",
+      "milling wheat",
+      "grain"
+    ]
+  },
+  {
+    "commodity_code": "MARINE-PUMP",
+    "description": "Marine centrifugal pump",
+    "unit": "UNIT",
+    "benchmark_usd": 1850.0,
+    "keywords": [
+      "marine pump",
+      "centrifugal pump",
+      "bilge pump"
+    ]
+  },
+  {
+    "commodity_code": "COTTON-YARN",
+    "description": "Cotton yarn",
+    "unit": "KG",
+    "benchmark_usd": 3.2,
+    "keywords": [
+      "cotton yarn",
+      "combed yarn",
+      "ring-spun"
+    ]
+  },
+  {
+    "commodity_code": "ELEC-PCB",
+    "description": "Printed circuit board assembly",
+    "unit": "UNIT",
+    "benchmark_usd": 12.5,
+    "keywords": [
+      "pcb",
+      "printed circuit",
+      "circuit board"
+    ]
+  }
+]

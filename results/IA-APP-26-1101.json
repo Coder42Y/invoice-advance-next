@@ -1,0 +1,63 @@
+{
+  "application_no": "IA-APP-26-1101",
+  "customer": "Sunfield Agro Supplies Ltd",
+  "special_instructions": [
+    "Agricultural inputs and grain only"
+  ],
+  "advance_usd": 35000,
+  "advance_before_rounding_usd": 35000.0,
+  "binding_cap": "requested amount",
+  "caps": {
+    "requested amount": 35000.0,
+    "eligible × margin": 35360.0,
+    "available limit": 380000.0
+  },
+  "eligible_value_usd": 44200.0,
+  "tenor_days": 60,
+  "maturity_date": "2027-01-17",
+  "utilisation": 0.31,
+  "risk_score": 0,
+  "risk_band": "LOW",
+  "route": "L1",
+  "levels": [
+    "L1"
+  ],
+  "flags": [],
+  "invoices": [
+    {
+      "file": "doc_02.pdf",
+      "invoice_no": "GF-INV-5521",
+      "counterparty": "Greenleaf Fertilisers Co.",
+      "fx": 1.0,
+      "value_used_usd": 44200.0,
+      "goods": 43000.0,
+      "freight": 1200.0,
+      "eligible_base_usd": 44200.0,
+      "eligible_value_usd": 44200.0,
+      "ineligible": [],
+      "billed": 100.0,
+      "shipped": 100.0,
+      "unit": "MT",
+      "shipped_ratio": 1.0,
+      "transport": [
+        {
+          "doc_no": "BL-BRV-778120",
+          "file": "doc_04.pdf",
+          "quantity": 100.0,
+          "unit": "MT"
+        }
+      ]
+    }
+  ],
+  "concentration": [
+    {
+      "party": "Greenleaf Fertilisers Co.",
+      "share": 100.0,
+      "warning": true,
+      "amount": 44200.0
+    }
+  ],
+  "prices": {},
+  "proposed_advance_usd": null,
+  "approved_advance_usd": null
+}

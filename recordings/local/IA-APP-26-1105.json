@@ -1,0 +1,908 @@
+{
+  "docs": [
+    {
+      "case_id": "CASE-005",
+      "file": "doc_01.pdf",
+      "sha": "88f151cc120936afaf42a43e9deaa86fcb49ec9f5212f46a68a7fce6d24adbe1",
+      "doc_type": "APPLICATION",
+      "type_confidence": 0.98,
+      "fields": {
+        "application_no": {
+          "raw": "IA-APP-26-1105",
+          "source_text": "IA-APP-26-1105",
+          "value": "IA-APP-26-1105",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13780648263728437,
+            0.4773040486537725,
+            0.15249486316837715
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "customer_id": {
+          "raw": "CUST-1004",
+          "source_text": "CUST-1004",
+          "value": "CUST-1004",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.18056742505648665,
+            0.44703565417597363,
+            0.19525580558757943
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "applicant_name": {
+          "raw": "Pinecrest Electronics Ltd",
+          "source_text": "Pinecrest Electronics Ltd",
+          "value": "Pinecrest Electronics Ltd",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2019478962660878,
+            0.5335922452538938,
+            0.2166362767971806
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "goods_description": {
+          "raw": "PCB assemblies",
+          "source_text": "PCB assemblies",
+          "value": "PCB assemblies",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2660893098948912,
+            0.4781204645342277,
+            0.28077769042598405
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "signatory_name": {
+          "raw": "Lena Ortiz, Owner",
+          "source_text": "Lena Ortiz, Owner",
+          "value": "Lena Ortiz, Owner",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.45537111551349974,
+            0.48989817999496565,
+            0.4700594960445925
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "application_date": {
+          "raw": "20 Nov 2026",
+          "source_text": "20 Nov 2026",
+          "value": "2026-11-20",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.15918695384688553,
+            0.4529472228787157,
+            0.1738753343779783
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "transaction_type": {
+          "raw": "[X] Import / purchase financing [ ] Export / sales financing",
+          "source_text": "[X] Import / purchase financing [ ] Export / sales financing",
+          "value": "IMPORT_PURCHASE",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.22332836747568896,
+            0.7495829229892972,
+            0.23801674800678174
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "counterparties": {
+          "raw": "Zentra Circuit Works Ltd",
+          "source_text": "Zentra Circuit Works Ltd",
+          "value": [
+            "Zentra Circuit Works Ltd"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2447088386852901,
+            0.5302055419899221,
+            0.25939721921638287
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "invoice_numbers": {
+          "raw": "PE-3301, PE-3302",
+          "source_text": "PE-3301, PE-3302",
+          "value": [
+            "PE-3301",
+            "PE-3302"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2874697811044924,
+            0.49328483199263407,
+            0.3021581616355852
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "requested_currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.3088502704385435,
+            0.39913854667207355,
+            0.3235386509696363
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "requested_amount": {
+          "raw": "40,000.00",
+          "source_text": "40,000.00",
+          "value": 40000.0,
+          "page": 1,
+          "bbox": [
+            0.4033416401833488,
+            0.3088502704385435,
+            0.4705911876300562,
+            0.3235386509696363
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "requested_tenor_days": {
+          "raw": "90",
+          "source_text": "90",
+          "value": 90,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.3302307416481447,
+            0.384034596552136,
+            0.3449191221792375
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "signed": {
+          "raw": "/signed/",
+          "source_text": "/signed/",
+          "value": true,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.4768050176017409,
+            0.4201691377879308,
+            0.49127960212047367
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-005",
+      "file": "doc_02.png",
+      "sha": "d8ea98eb960d98eedece2cff0eb2752fdbc591db0ab8f3382c1852966bfb19ae",
+      "doc_type": "INVOICE",
+      "type_confidence": 0.98,
+      "fields": {
+        "invoice_no": {
+          "raw": "PE-3301",
+          "source_text": "PE-3301",
+          "value": "PE-3301",
+          "page": 1,
+          "bbox": [
+            0.6437632135306554,
+            0.1408987052551409,
+            0.6966173361522199,
+            0.14927646610814926
+          ],
+          "confidence": 0.79,
+          "critical": true,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "invoice_date": {
+          "raw": "01. Nov 2026,",
+          "source_text": "01. Nov 2026,",
+          "value": "2026-11-01",
+          "page": 1,
+          "bbox": [
+            0.6437632135306554,
+            0.1607006854531607,
+            0.726215644820296,
+            0.16984006092916984
+          ],
+          "confidence": 0.73,
+          "critical": true,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "seller": {
+          "raw": "Zentra Circuit Works Ltd",
+          "source_text": "Zentra Circuit Works Ltd",
+          "value": "Zentra Circuit Works Ltd",
+          "page": 1,
+          "bbox": [
+            0.10465116279069768,
+            0.07920792079207921,
+            0.273784355179704,
+            0.09063214013709063
+          ],
+          "confidence": 0.79,
+          "critical": true,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "buyer": {
+          "raw": "Pinecrest Electronics Ltd",
+          "source_text": "Pinecrest Electronics Ltd",
+          "value": "Pinecrest Electronics Ltd",
+          "page": 1,
+          "bbox": [
+            0.10782241014799154,
+            0.15841584158415842,
+            0.28118393234672306,
+            0.16984006092916984
+          ],
+          "confidence": 0.79,
+          "critical": true,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "lines": {
+          "raw": "1 | PCB assembly, 4-layer, controiler board. 2,000 | UNIT 12.00 24,000.00",
+          "source_text": "1 | PCB assembly, 4-layer, controiler board. 2,000 | UNIT 12.00 24,000.00",
+          "value": [
+            {
+              "description": "PCB assembly, 4-layer, controiler board.",
+              "qty": 2000.0,
+              "unit": "UNIT",
+              "unit_price": 12.0,
+              "amount": 24000.0
+            },
+            {
+              "description": "PCB assembly, 2-layer. power board",
+              "qty": 500.0,
+              "unit": "UNIT",
+              "unit_price": 12.5,
+              "amount": 6250.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.11416490486257928,
+            0.2985529322162985,
+            0.8710359408033826,
+            0.32901751713632904
+          ],
+          "confidence": 0.73,
+          "critical": true,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1 | PCB assembly, 4-layer, controiler board. 2,000 | UNIT 12.00 24,000.00",
+              "bbox": null
+            },
+            {
+              "page": 1,
+              "source_text": "2 | PCB assembly, 2-layer. power board 500 |. UNIT 12.50 6,250.00",
+              "bbox": null
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6955602536997886,
+            0.28484386900228487,
+            0.7325581395348837,
+            0.2955064737242955
+          ],
+          "confidence": 0.73,
+          "critical": true,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "po_ref": {
+          "raw": "PEL-PO-118",
+          "source_text": "PEL-PO-118",
+          "value": "PEL-PO-118",
+          "page": 1,
+          "bbox": [
+            0.6448202959830867,
+            0.18202589489718202,
+            0.7272727272727273,
+            0.19116527037319117
+          ],
+          "confidence": 0.73,
+          "critical": false,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "incoterm": {
+          "raw": "FCA Brevon",
+          "source_text": "FCA Brevon",
+          "value": "FCA Brevon",
+          "page": 1,
+          "bbox": [
+            0.645877378435518,
+            0.20335110434120335,
+            0.7241014799154334,
+            0.2124904798172125
+          ],
+          "confidence": 0.73,
+          "critical": false,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "payment_terms_days": {
+          "raw": "60",
+          "source_text": "60",
+          "value": 60,
+          "page": 1,
+          "bbox": [
+            0.645877378435518,
+            0.22543792840822544,
+            0.6617336152219874,
+            0.2338156892612338
+          ],
+          "confidence": 0.73,
+          "critical": true,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "due_date": {
+          "raw": "31.Dec 2026",
+          "source_text": "31.Dec 2026",
+          "value": "2026-12-31",
+          "page": 1,
+          "bbox": [
+            0.6469344608879493,
+            0.24447829398324447,
+            0.7293868921775899,
+            0.2536176694592536
+          ],
+          "confidence": 0.73,
+          "critical": false,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "stated_total": {
+          "raw": "32,050.00",
+          "source_text": "32,050.00",
+          "value": 32050.0,
+          "page": 1,
+          "bbox": [
+            0.7558139534883721,
+            0.3556740289413557,
+            0.8192389006342494,
+            0.36633663366336633
+          ],
+          "confidence": 0.79,
+          "critical": true,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "stated_subtotal": {
+          "raw": "32,050.00",
+          "source_text": "32,050.00",
+          "value": 32050.0,
+          "page": 1,
+          "bbox": [
+            0.7558139534883721,
+            0.3556740289413557,
+            0.8192389006342494,
+            0.36633663366336633
+          ],
+          "confidence": 0.73,
+          "critical": false,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "tax": {
+          "raw": "0.00",
+          "source_text": "0.00",
+          "value": 0.0,
+          "page": 1,
+          "bbox": [
+            0.7558139534883721,
+            0.37776085300837775,
+            0.7843551797040169,
+            0.38613861386138615
+          ],
+          "confidence": 0.73,
+          "critical": false,
+          "signals": {
+            "source": "OCR",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-005",
+      "file": "doc_03.pdf",
+      "sha": "db418087f4d04f14b4dc4ae304637ff0a8811b0fd9a6f343c7de834f1e681334",
+      "doc_type": "PURCHASE_ORDER",
+      "type_confidence": 0.98,
+      "fields": {
+        "po_no": {
+          "raw": "PEL-PO-118",
+          "source_text": "PEL-PO-118",
+          "value": "PEL-PO-118",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7487258016640017,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "po_date": {
+          "raw": "10 Oct 2026",
+          "source_text": "10 Oct 2026",
+          "value": "2026-10-10",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7453845203447761,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "buyer": {
+          "raw": "Pinecrest Electronics Ltd",
+          "source_text": "Pinecrest Electronics Ltd",
+          "value": "Pinecrest Electronics Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.28680651430663096,
+            0.0785344743713752
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "seller": {
+          "raw": "Zentra Circuit Works Ltd",
+          "source_text": "Zentra Circuit Works Ltd",
+          "value": "Zentra Circuit Works Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.281726485043825,
+            0.15951089214197794
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "lines": {
+          "raw": "1     PCB assembly, controller board                           2,000       UNIT              12.00         24,000.00",
+          "source_text": "1     PCB assembly, controller board                           2,000       UNIT              12.00         24,000.00",
+          "value": [
+            {
+              "description": "PCB assembly, controller board",
+              "qty": 2000.0,
+              "unit": "UNIT",
+              "unit_price": 12.0,
+              "amount": 24000.0
+            },
+            {
+              "description": "PCB assembly, power board",
+              "qty": 500.0,
+              "unit": "UNIT",
+              "unit_price": 12.5,
+              "amount": 6250.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.2613919961848758,
+            0.11325663296248999,
+            0.2752643596030078
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     PCB assembly, controller board                           2,000       UNIT              12.00         24,000.00",
+              "bbox": [
+                0.5256229496682814,
+                0.2613919961848758,
+                0.5613493598633035,
+                0.2752643596030078
+              ]
+            },
+            {
+              "page": 1,
+              "source_text": "2     PCB assembly, power board                                  500       UNIT              12.50          6,250.00",
+              "bbox": [
+                0.5375317018003187,
+                0.2827724673944769,
+                0.5613493085970002,
+                0.296644830812609
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.6949322233836888,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "total": {
+          "raw": "30,250.00",
+          "source_text": "30,250.00",
+          "value": 30250.0,
+          "page": 1,
+          "bbox": [
+            0.2105976164244932,
+            0.3106163893456653,
+            0.2853192788471644,
+            0.3269724730203062
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "delivery_terms": {
+          "raw": "FCA Brevon",
+          "source_text": "FCA Brevon",
+          "value": "FCA Brevon",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7453542732258143,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    }
+  ],
+  "full": true,
+  "batches": [
+    {
+      "data": {
+        "documents": [
+          {
+            "index": 1,
+            "doc_type": "INVOICE",
+            "title": "COMMERCIAL INVOICE",
+            "identifier": "PE-3301",
+            "amount": "32050.00",
+            "seller": "Zentra Circuit Works Ltd",
+            "buyer": "Pinecrest Electronics Ltd",
+            "file": "doc_02.png",
+            "sha": "d8ea98eb960d98eedece2cff0eb2752fdbc591db0ab8f3382c1852966bfb19ae"
+          }
+        ]
+      },
+      "usage": {
+        "input": 2078,
+        "output": 65
+      },
+      "mode": "local",
+      "provider": "openai-codex",
+      "id": "gpt-6.3-astra",
+      "reasoning": "medium",
+      "elapsed_ms": 11019
+    },
+    {
+      "data": {
+        "documents": [
+          {
+            "index": 1,
+            "doc_type": "APPLICATION",
+            "title": "Invoice Advance - Financing Request Form",
+            "identifier": "IA-APP-26-1105",
+            "amount": "40000.00",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_01.pdf",
+            "sha": "88f151cc120936afaf42a43e9deaa86fcb49ec9f5212f46a68a7fce6d24adbe1"
+          },
+          {
+            "index": 2,
+            "doc_type": "PURCHASE_ORDER",
+            "title": "PURCHASE ORDER",
+            "identifier": "PEL-PO-118",
+            "amount": "30250.00",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_03.pdf",
+            "sha": "db418087f4d04f14b4dc4ae304637ff0a8811b0fd9a6f343c7de834f1e681334"
+          }
+        ]
+      },
+      "usage": {
+        "input": 734,
+        "output": 98
+      },
+      "mode": "local",
+      "provider": "openai-codex",
+      "id": "gpt-6.3-astra",
+      "reasoning": "medium",
+      "elapsed_ms": 6882
+    }
+  ],
+  "recommendation": {
+    "data": {
+      "summary": "IA-APP-26-1105 — Pinecrest Electronics Ltd: The eligible value × margin cap limits the advance to USD 0. PE-3301 is ineligible because shipment evidence is missing. Request the missing transport document showing shipment for PE-3301 and missing invoice PE-3302. Before reassessment, reconcile PE-3301’s stated USD 32,050 total with the recomputed goods total of USD 30,250."
+    },
+    "usage": {
+      "input": 791,
+      "output": 110
+    },
+    "mode": "local",
+    "provider": "openai-codex",
+    "id": "gpt-6.3-astra",
+    "reasoning": "medium",
+    "elapsed_ms": 6250
+  },
+  "result": {
+    "application_no": "IA-APP-26-1105",
+    "customer": "Pinecrest Electronics Ltd",
+    "special_instructions": [],
+    "advance_usd": 0,
+    "advance_before_rounding_usd": 0.0,
+    "binding_cap": "eligible × margin",
+    "caps": {
+      "requested amount": 40000.0,
+      "eligible × margin": 0.0,
+      "available limit": 230000.0
+    },
+    "eligible_value_usd": 0.0,
+    "tenor_days": null,
+    "maturity_date": null,
+    "utilisation": 0.08,
+    "risk_score": 10,
+    "risk_band": "LOW",
+    "route": "DOCS_REQUESTED",
+    "levels": [],
+    "flags": [
+      {
+        "id": "C01::Missing TRANSPORT_DOCUMENT",
+        "rule": "C01",
+        "severity": "CRITICAL",
+        "detail": "Missing TRANSPORT_DOCUMENT",
+        "invoice": "",
+        "points": 0
+      },
+      {
+        "id": "T03::Missing PE-3302",
+        "rule": "T03",
+        "severity": "CRITICAL",
+        "detail": "Missing PE-3302",
+        "invoice": "",
+        "points": 0
+      },
+      {
+        "id": "T04:PE-3301:Stated 32050.00, recomputed 30250.00, goods 30250.00",
+        "rule": "T04",
+        "severity": "MAJOR",
+        "detail": "Stated 32050.00, recomputed 30250.00, goods 30250.00",
+        "invoice": "PE-3301",
+        "points": 10
+      },
+      {
+        "id": "T06:PE-3301:No shipment evidence",
+        "rule": "T06",
+        "severity": "CRITICAL",
+        "detail": "No shipment evidence",
+        "invoice": "PE-3301",
+        "points": 0
+      }
+    ],
+    "invoices": [
+      {
+        "file": "doc_02.png",
+        "invoice_no": "PE-3301",
+        "counterparty": "Zentra Circuit Works Ltd",
+        "fx": 1.0,
+        "value_used_usd": 30250.0,
+        "goods": 30250.0,
+        "freight": 0.0,
+        "eligible_base_usd": 30250.0,
+        "eligible_value_usd": 0.0,
+        "ineligible": [
+          "T06"
+        ],
+        "billed": 2500.0,
+        "shipped": 0.0,
+        "unit": "UNIT",
+        "shipped_ratio": 0.0,
+        "transport": []
+      }
+    ],
+    "concentration": [],
+    "prices": {
+      "ELEC-PCB": 12.1
+    },
+    "proposed_advance_usd": null,
+    "approved_advance_usd": null
+  }
+}

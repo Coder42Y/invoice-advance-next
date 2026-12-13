@@ -1,0 +1,1933 @@
+{
+  "docs": [
+    {
+      "case_id": "CASE-004",
+      "file": "doc_01.pdf",
+      "sha": "b4bf5f6ae576f9e79f088917bd8d94bc1f93a2abc57132ec74d02d45b9284700",
+      "doc_type": "APPLICATION",
+      "type_confidence": 0.98,
+      "fields": {
+        "application_no": {
+          "raw": "IA-APP-26-1104",
+          "source_text": "IA-APP-26-1104",
+          "value": "IA-APP-26-1104",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13780648263728437,
+            0.4773040486537725,
+            0.15249486316837715
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.13780648263728437,
+              0.4773040486537725,
+              0.15249486316837715
+            ]
+          ]
+        },
+        "customer_id": {
+          "raw": "CUST-1002",
+          "source_text": "CUST-1002",
+          "value": "CUST-1002",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.18056742505648665,
+            0.44703565417597363,
+            0.19525580558757943
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.18056742505648665,
+              0.44703565417597363,
+              0.19525580558757943
+            ]
+          ]
+        },
+        "applicant_name": {
+          "raw": "Bluecrest Marine Parts Co.",
+          "source_text": "Bluecrest Marine Parts Co.",
+          "value": "Bluecrest Marine Parts Co.",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2019478962660878,
+            0.5478646303007435,
+            0.2166362767971806
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2019478962660878,
+              0.5478646303007435,
+              0.2166362767971806
+            ]
+          ]
+        },
+        "goods_description": {
+          "raw": "Marine centrifugal pumps",
+          "source_text": "Marine centrifugal pumps",
+          "value": "Marine centrifugal pumps",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2660893098948912,
+            0.5369486501326003,
+            0.28077769042598405
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2660893098948912,
+              0.5369486501326003,
+              0.28077769042598405
+            ]
+          ]
+        },
+        "signatory_name": {
+          "raw": "Tom Ashby, CFO",
+          "source_text": "Tom Ashby, CFO",
+          "value": "Tom Ashby, CFO",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.45537111551349974,
+            0.48400178611800787,
+            0.4700594960445925
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.45537111551349974,
+              0.48400178611800787,
+              0.4700594960445925
+            ]
+          ]
+        },
+        "application_date": {
+          "raw": "19 Nov 2026",
+          "source_text": "19 Nov 2026",
+          "value": "2026-11-19",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.15918695384688553,
+            0.4529472228787157,
+            0.1738753343779783
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.15918695384688553,
+              0.4529472228787157,
+              0.1738753343779783
+            ]
+          ]
+        },
+        "transaction_type": {
+          "raw": "[X] Import / purchase financing [ ] Export / sales financing",
+          "source_text": "[X] Import / purchase financing [ ] Export / sales financing",
+          "value": "IMPORT_PURCHASE",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.22332836747568896,
+            0.7495829229892972,
+            0.23801674800678174
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.22332836747568896,
+              0.7495829229892972,
+              0.23801674800678174
+            ]
+          ]
+        },
+        "counterparties": {
+          "raw": "Ostrana Maritime Trading LLC",
+          "source_text": "Ostrana Maritime Trading LLC",
+          "value": [
+            "Ostrana Maritime Trading LLC"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2447088386852901,
+            0.5705431511038405,
+            0.25939721921638287
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2447088386852901,
+              0.5705431511038405,
+              0.25939721921638287
+            ]
+          ]
+        },
+        "invoice_numbers": {
+          "raw": "OMT-2210",
+          "source_text": "OMT-2210",
+          "value": [
+            "OMT-2210"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2874697811044924,
+            0.4394761301528402,
+            0.3021581616355852
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2874697811044924,
+              0.4394761301528402,
+              0.3021581616355852
+            ]
+          ]
+        },
+        "requested_currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.3088502704385435,
+            0.39913854667207355,
+            0.3235386509696363
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.3088502704385435,
+              0.39913854667207355,
+              0.3235386509696363
+            ]
+          ]
+        },
+        "requested_amount": {
+          "raw": "60,000.00",
+          "source_text": "60,000.00",
+          "value": 60000.0,
+          "page": 1,
+          "bbox": [
+            0.4033416401833488,
+            0.3088502704385435,
+            0.4705911876300562,
+            0.3235386509696363
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.4033416401833488,
+              0.3088502704385435,
+              0.4705911876300562,
+              0.3235386509696363
+            ]
+          ]
+        },
+        "requested_tenor_days": {
+          "raw": "90",
+          "source_text": "90",
+          "value": 90,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.3302307416481447,
+            0.384034596552136,
+            0.3449191221792375
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.3302307416481447,
+              0.384034596552136,
+              0.3449191221792375
+            ]
+          ]
+        },
+        "signed": {
+          "raw": "/signed/",
+          "source_text": "/signed/",
+          "value": true,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.4768050176017409,
+            0.4201691377879308,
+            0.49127960212047367
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.4768050176017409,
+              0.4201691377879308,
+              0.49127960212047367
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-004",
+      "file": "doc_02.pdf",
+      "sha": "92855eb4c143a016be4820e7abff913728c63ad932d31836b4a6786ce32b5fb5",
+      "doc_type": "INVOICE",
+      "type_confidence": 0.98,
+      "fields": {
+        "invoice_no": {
+          "raw": "OMT-2210",
+          "source_text": "OMT-2210",
+          "value": "OMT-2210",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7352698837639104,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.13404674672647057,
+              0.7352698837639104,
+              0.14873513631978838
+            ]
+          ]
+        },
+        "invoice_date": {
+          "raw": "12 Nov 2026",
+          "source_text": "12 Nov 2026",
+          "value": "2026-11-12",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7487409252234827,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.15542721793607173,
+              0.7487409252234827,
+              0.1701155984671645
+            ]
+          ]
+        },
+        "seller": {
+          "raw": "Ostrana Maritime Trading LLC",
+          "source_text": "Ostrana Maritime Trading LLC",
+          "value": "Ostrana Maritime Trading LLC",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.322064119790895,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.06381401809487092,
+              0.322064119790895,
+              0.0785344743713752
+            ]
+          ]
+        },
+        "buyer": {
+          "raw": "Bluecrest Marine Parts Co.",
+          "source_text": "Bluecrest Marine Parts Co.",
+          "value": "Bluecrest Marine Parts Co.",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.2977224688416225,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.14479044039658617,
+              0.2977224688416225,
+              0.15951089214197794
+            ]
+          ]
+        },
+        "lines": {
+          "raw": "Marine centrifugal pump, 50 m3/h, bronze\n 1                                                                 40      UNIT            1,900.00              76,000.00\n       impeller",
+          "source_text": "Marine centrifugal pump, 50 m3/h, bronze\n 1                                                                 40      UNIT            1,900.00              76,000.00\n       impeller",
+          "value": [
+            {
+              "description": "Marine centrifugal pump, 50 m3/h, bronze impeller",
+              "qty": 40.0,
+              "unit": "UNIT",
+              "unit_price": 1900.0,
+              "amount": 76000.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.14341270296970315,
+            0.30410840683039475,
+            0.4232359905854561,
+            0.33305043483455493
+          ],
+          "confidence": 0.91,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "Marine centrifugal pump, 50 m3/h, bronze\n 1                                                                 40      UNIT            1,900.00              76,000.00\n       impeller",
+              "bbox": [
+                0.14341270296970315,
+                0.30410840683039475,
+                0.4232359905854561,
+                0.33305043483455493
+              ],
+              "boxes": [
+                [
+                  0.14341270296970315,
+                  0.30410840683039475,
+                  0.4232359905854561,
+                  0.31879678736148753
+                ],
+                [
+                  0.14341270296970315,
+                  0.31836205430346215,
+                  0.19632938394821284,
+                  0.33305043483455493
+                ]
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6716667546738208,
+            0.4140384885020664,
+            0.7136523703744337,
+            0.4287589493096832
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6716667546738208,
+              0.4140384885020664,
+              0.7136523703744337,
+              0.4287589493096832
+            ]
+          ]
+        },
+        "po_ref": {
+          "raw": "BMP-PO-3320",
+          "source_text": "BMP-PO-3320",
+          "value": "BMP-PO-3320",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.7613199842714982,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.17680768914567288,
+              0.7613199842714982,
+              0.19149606967676566
+            ]
+          ]
+        },
+        "incoterm": {
+          "raw": "CIF Port Aldor",
+          "source_text": "CIF Port Aldor",
+          "value": "CIF Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7587951188327278,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.198188160355274,
+              0.7587951188327278,
+              0.21287654088636682
+            ]
+          ]
+        },
+        "payment_terms_days": {
+          "raw": "90",
+          "source_text": "90",
+          "value": 90,
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.21956863156487516,
+            0.679828298896903,
+            0.23425701209596794
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.21956863156487516,
+              0.679828298896903,
+              0.23425701209596794
+            ]
+          ]
+        },
+        "due_date": {
+          "raw": "10 Feb 2027",
+          "source_text": "10 Feb 2027",
+          "value": "2027-02-10",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.24094910277447631,
+            0.7479093857835465,
+            0.25563748330556907
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.24094910277447631,
+              0.7479093857835465,
+              0.25563748330556907
+            ]
+          ]
+        },
+        "stated_total": {
+          "raw": "78,500.00",
+          "source_text": "78,500.00",
+          "value": 78500.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.4139850576234264,
+            0.8386781701415822,
+            0.4286734381545192
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.4139850576234264,
+              0.8386781701415822,
+              0.4286734381545192
+            ]
+          ]
+        },
+        "stated_subtotal": {
+          "raw": "76,000.00",
+          "source_text": "76,000.00",
+          "value": 76000.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.349843643994623,
+            0.8386781701415822,
+            0.36453202452571576
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.349843643994623,
+              0.8386781701415822,
+              0.36453202452571576
+            ]
+          ]
+        },
+        "freight": {
+          "raw": "2,500.00",
+          "source_text": "2,500.00",
+          "value": 2500.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.3712241152042241,
+            0.8302719831190316,
+            0.3859124957353169
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.3712241152042241,
+              0.8302719831190316,
+              0.3859124957353169
+            ]
+          ]
+        },
+        "tax": {
+          "raw": "0.00",
+          "source_text": "0.00",
+          "value": 0.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.3926045864138253,
+            0.8008503029069532,
+            0.40729296694491807
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.7714286226948748,
+              0.3926045864138253,
+              0.8008503029069532,
+              0.40729296694491807
+            ]
+          ]
+        },
+        "seller_country": {
+          "raw": "Veldra",
+          "source_text": "Veldra",
+          "value": "Veldra",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.09226785950680326,
+            0.1490115087724335,
+            0.10695624910012105
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.09226785950680326,
+              0.1490115087724335,
+              0.10695624910012105
+            ]
+          ]
+        },
+        "buyer_country": {
+          "raw": "Aldoria",
+          "source_text": "Aldoria",
+          "value": "Aldoria",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.17324427727740602,
+            0.15236793928429165,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.17324427727740602,
+              0.15236793928429165,
+              0.1879326578084988
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-004",
+      "file": "doc_03.pdf",
+      "sha": "a3a054c9d7cbecdd15bc9f16adaf6bbc4cef9d710681db49f80f0dcd383986bf",
+      "doc_type": "PURCHASE_ORDER",
+      "type_confidence": 0.98,
+      "fields": {
+        "po_no": {
+          "raw": "BMP-PO-3320",
+          "source_text": "BMP-PO-3320",
+          "value": "BMP-PO-3320",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7613199842714982,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.13404674672647057,
+              0.7613199842714982,
+              0.14873513631978838
+            ]
+          ]
+        },
+        "po_date": {
+          "raw": "20 Oct 2026",
+          "source_text": "20 Oct 2026",
+          "value": "2026-10-20",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7453845203447761,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.15542721793607173,
+              0.7453845203447761,
+              0.1701155984671645
+            ]
+          ]
+        },
+        "buyer": {
+          "raw": "Bluecrest Marine Parts Co.",
+          "source_text": "Bluecrest Marine Parts Co.",
+          "value": "Bluecrest Marine Parts Co.",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.2977224688416225,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.06381401809487092,
+              0.2977224688416225,
+              0.0785344743713752
+            ]
+          ]
+        },
+        "seller": {
+          "raw": "Ostrana Maritime Trading LLC",
+          "source_text": "Ostrana Maritime Trading LLC",
+          "value": "Ostrana Maritime Trading LLC",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.322064119790895,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.10531745633008117,
+              0.14479044039658617,
+              0.322064119790895,
+              0.15951089214197794
+            ]
+          ]
+        },
+        "lines": {
+          "raw": "1     Marine centrifugal pump 50 m3/h                             40       UNIT           1,900.00         76,000.00",
+          "source_text": "1     Marine centrifugal pump 50 m3/h                             40       UNIT           1,900.00         76,000.00",
+          "value": [
+            {
+              "description": "Marine centrifugal pump 50 m3/h",
+              "qty": 40.0,
+              "unit": "UNIT",
+              "unit_price": 1900.0,
+              "amount": 76000.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.26134744628674245,
+            0.8946828128180113,
+            0.27603582681783523
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Marine centrifugal pump 50 m3/h                             40       UNIT           1,900.00         76,000.00",
+              "bbox": [
+                0.10531745633008117,
+                0.26134744628674245,
+                0.8946828128180113,
+                0.27603582681783523
+              ],
+              "boxes": [
+                [
+                  0.10531745633008117,
+                  0.26134744628674245,
+                  0.8946828128180113,
+                  0.27603582681783523
+                ]
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.6949322233836888,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.17680768914567288,
+              0.6949322233836888,
+              0.19149606967676566
+            ]
+          ]
+        },
+        "total": {
+          "raw": "76,000.00",
+          "source_text": "76,000.00",
+          "value": 76000.0,
+          "page": 1,
+          "bbox": [
+            0.2105976164244932,
+            0.2892359362605142,
+            0.2853192788471644,
+            0.30559200181070506
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.2105976164244932,
+              0.2892359362605142,
+              0.2853192788471644,
+              0.30559200181070506
+            ]
+          ]
+        },
+        "delivery_terms": {
+          "raw": "CIF Port Aldor",
+          "source_text": "CIF Port Aldor",
+          "value": "CIF Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7587951188327278,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.6630159248518019,
+              0.198188160355274,
+              0.7587951188327278,
+              0.21287654088636682
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-004",
+      "file": "doc_04.pdf",
+      "sha": "ce9de118ca058760816385c93440ecb4cd9dd03012f2ef414867c547cbb338f0",
+      "doc_type": "TRANSPORT_DOCUMENT",
+      "type_confidence": 0.98,
+      "fields": {
+        "doc_no": {
+          "raw": "BL-VEL-30877",
+          "source_text": "BL-VEL-30877",
+          "value": "BL-VEL-30877",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13048333485820374,
+            0.4663880684856293,
+            0.14517172445152152
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.13048333485820374,
+              0.4663880684856293,
+              0.14517172445152152
+            ]
+          ]
+        },
+        "shipper": {
+          "raw": "Ostrana Maritime Trading LLC",
+          "source_text": "Ostrana Maritime Trading LLC",
+          "value": "Ostrana Maritime Trading LLC",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.15186380606780486,
+            0.5705431511038405,
+            0.16655218659889764
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.15186380606780486,
+              0.5705431511038405,
+              0.16655218659889764
+            ]
+          ]
+        },
+        "consignee": {
+          "raw": "Bluecrest Marine Parts Co.",
+          "source_text": "Bluecrest Marine Parts Co.",
+          "value": "Bluecrest Marine Parts Co.",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.17324427727740602,
+            0.5478646303007435,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.17324427727740602,
+              0.5478646303007435,
+              0.1879326578084988
+            ]
+          ]
+        },
+        "port_of_loading": {
+          "raw": "Veldra Bay",
+          "source_text": "Veldra Bay",
+          "value": "Veldra Bay",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2160052196966083,
+            0.4411695074179778,
+            0.23069360022770108
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2160052196966083,
+              0.4411695074179778,
+              0.23069360022770108
+            ]
+          ]
+        },
+        "port_of_discharge": {
+          "raw": "Port Aldor",
+          "source_text": "Port Aldor",
+          "value": "Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.23738569090620945,
+            0.4344415228347805,
+            0.25207407143730226
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.23738569090620945,
+              0.4344415228347805,
+              0.25207407143730226
+            ]
+          ]
+        },
+        "vessel": {
+          "raw": "MV Grey Petrel",
+          "source_text": "MV Grey Petrel",
+          "value": "MV Grey Petrel",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.19462474848700717,
+            0.47056088924479095,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.19462474848700717,
+              0.47056088924479095,
+              0.20931312901809995
+            ]
+          ]
+        },
+        "goods_description": {
+          "raw": "Marine pumps, 40 crates",
+          "source_text": "Marine pumps, 40 crates",
+          "value": "Marine pumps, 40 crates",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.30152710453501286,
+            0.5335922452538938,
+            0.3162155031905557
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.30152710453501286,
+              0.5335922452538938,
+              0.3162155031905557
+            ]
+          ]
+        },
+        "doc_kind": {
+          "raw": "BILL OF LADING",
+          "source_text": "BILL OF LADING",
+          "value": "BILL OF LADING",
+          "page": 1,
+          "bbox": [
+            0.5576983275393866,
+            0.06331513807713506,
+            0.7592856860892474,
+            0.08784923640242137
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.5576983275393866,
+              0.06331513807713506,
+              0.7592856860892474,
+              0.08784923640242137
+            ]
+          ]
+        },
+        "shipment_date": {
+          "raw": "14 Nov 2026",
+          "source_text": "14 Nov 2026",
+          "value": "2026-11-14",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2587661621158106,
+            0.4529472228787157,
+            0.2734545426469034
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2587661621158106,
+              0.4529472228787157,
+              0.2734545426469034
+            ]
+          ]
+        },
+        "invoice_refs": {
+          "raw": "OMT-2210",
+          "source_text": "OMT-2210",
+          "value": [
+            "OMT-2210"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.28014663332541173,
+            0.4394761301528402,
+            0.2948350138565045
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.28014663332541173,
+              0.4394761301528402,
+              0.2948350138565045
+            ]
+          ]
+        },
+        "quantity": {
+          "raw": "40",
+          "source_text": "40",
+          "value": 40.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.32290759386906404,
+            0.384034596552136,
+            0.3375959744001568
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.32290759386906404,
+              0.384034596552136,
+              0.3375959744001568
+            ]
+          ]
+        },
+        "unit": {
+          "raw": "UNIT",
+          "source_text": "UNIT",
+          "value": "UNIT",
+          "page": 1,
+          "bbox": [
+            0.38823771569656296,
+            0.32290759386906404,
+            0.42351044474030797,
+            0.3375959744001568
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.38823771569656296,
+              0.32290759386906404,
+              0.42351044474030797,
+              0.3375959744001568
+            ]
+          ]
+        },
+        "gross_weight_kg": {
+          "raw": "12,950",
+          "source_text": "12,950",
+          "value": 12950.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.34428806507866516,
+            0.4134562767642145,
+            0.358976445609758
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.34428806507866516,
+              0.4134562767642145,
+              0.358976445609758
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    },
+    {
+      "case_id": "CASE-004",
+      "file": "doc_05.pdf",
+      "sha": "4a7a7447fba2c40cdc76b2f9f176d6901e19ecdf03edd7a3914ed3ad0950752e",
+      "doc_type": "PACKING_LIST",
+      "type_confidence": 0.98,
+      "fields": {
+        "pl_no": {
+          "raw": "PL-OMT-2210",
+          "source_text": "PL-OMT-2210",
+          "value": "PL-OMT-2210",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13048333485820374,
+            0.4630014164879609,
+            0.14517172445152152
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.13048333485820374,
+              0.4630014164879609,
+              0.14517172445152152
+            ]
+          ]
+        },
+        "invoice_ref": {
+          "raw": "OMT-2210",
+          "source_text": "OMT-2210",
+          "value": "OMT-2210",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.15186380606780486,
+            0.4394761301528402,
+            0.16655218659889764
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.15186380606780486,
+              0.4394761301528402,
+              0.16655218659889764
+            ]
+          ]
+        },
+        "packages": {
+          "raw": "40 wooden crates",
+          "source_text": "40 wooden crates",
+          "value": "40 wooden crates",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.17324427727740602,
+            0.48655689867574015,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.17324427727740602,
+              0.48655689867574015,
+              0.1879326578084988
+            ]
+          ]
+        },
+        "net_weight_kg": {
+          "raw": "11,600",
+          "source_text": "11,600",
+          "value": 11600.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2160052196966083,
+            0.4134562767642145,
+            0.23069360022770108
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.2160052196966083,
+              0.4134562767642145,
+              0.23069360022770108
+            ]
+          ]
+        },
+        "quantity": {
+          "raw": "40",
+          "source_text": "40",
+          "value": 40.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.19462474848700717,
+            0.384034596552136,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.19462474848700717,
+              0.384034596552136,
+              0.20931312901809995
+            ]
+          ]
+        },
+        "unit": {
+          "raw": "UNIT",
+          "source_text": "UNIT",
+          "value": "UNIT",
+          "page": 1,
+          "bbox": [
+            0.38823771569656296,
+            0.19462474848700717,
+            0.42351044474030797,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.38823771569656296,
+              0.19462474848700717,
+              0.42351044474030797,
+              0.20931312901809995
+            ]
+          ]
+        },
+        "gross_weight_kg": {
+          "raw": "12,400",
+          "source_text": "12,400",
+          "value": 12400.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.23738569090620945,
+            0.4134562767642145,
+            0.25207407143730226
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "boxes": [
+            [
+              0.367222222507035,
+              0.23738569090620945,
+              0.4134562767642145,
+              0.25207407143730226
+            ]
+          ]
+        }
+      },
+      "pages": 1
+    }
+  ],
+  "full": true,
+  "batches": [
+    {
+      "data": {
+        "documents": [
+          {
+            "index": 1,
+            "doc_type": "APPLICATION",
+            "title": "Invoice Advance - Financing Request Form",
+            "identifier": "IA-APP-26-1104",
+            "amount": "60,000.00",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_01.pdf",
+            "sha": "b4bf5f6ae576f9e79f088917bd8d94bc1f93a2abc57132ec74d02d45b9284700"
+          },
+          {
+            "index": 2,
+            "doc_type": "INVOICE",
+            "title": "COMMERCIAL INVOICE",
+            "identifier": "OMT-2210",
+            "amount": "78,500.00",
+            "seller": "Ostrana Maritime Trading LLC",
+            "buyer": "Bluecrest Marine Parts Co.",
+            "file": "doc_02.pdf",
+            "sha": "92855eb4c143a016be4820e7abff913728c63ad932d31836b4a6786ce32b5fb5"
+          },
+          {
+            "index": 3,
+            "doc_type": "PURCHASE_ORDER",
+            "title": "PURCHASE ORDER",
+            "identifier": "BMP-PO-3320",
+            "amount": "76,000.00",
+            "seller": "Ostrana Maritime Trading LLC",
+            "buyer": "Bluecrest Marine Parts Co.",
+            "file": "doc_03.pdf",
+            "sha": "a3a054c9d7cbecdd15bc9f16adaf6bbc4cef9d710681db49f80f0dcd383986bf"
+          },
+          {
+            "index": 4,
+            "doc_type": "TRANSPORT_DOCUMENT",
+            "title": "BILL OF LADING",
+            "identifier": "BL-VEL-30877",
+            "amount": "40",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_04.pdf",
+            "sha": "ce9de118ca058760816385c93440ecb4cd9dd03012f2ef414867c547cbb338f0"
+          },
+          {
+            "index": 5,
+            "doc_type": "PACKING_LIST",
+            "title": "PACKING LIST",
+            "identifier": "PL-OMT-2210",
+            "amount": "40",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_05.pdf",
+            "sha": "4a7a7447fba2c40cdc76b2f9f176d6901e19ecdf03edd7a3914ed3ad0950752e"
+          }
+        ]
+      },
+      "usage": {
+        "input": 1648,
+        "output": 334
+      },
+      "mode": "cloud",
+      "provider": "bailian",
+      "id": "qwen3.7-plus",
+      "reasoning": "off",
+      "elapsed_ms": 14759
+    }
+  ],
+  "recommendation": {
+    "data": {
+      "summary": "Application IA-APP-26-1104 for Bluecrest Marine Parts Co. is held at Compliance. The binding cap is determined by eligible value multiplied by margin, resulting in a maximum advance of $58,875 against the requested $60,000. However, approval is blocked by three major findings: a 550 kg weight discrepancy between packing and transport documents for invoice OMT-2210; an unapproved counterparty (Ostrana Maritime Trading LLC) with a 91.30% potential watchlist match; and high country risk associated with Veldra. Next human action requires L1-L3 review to resolve the document variance, validate the counterparty against the watchlist, and assess the high-risk jurisdiction exposure before any advance can be considered."
+    },
+    "usage": {
+      "input": 1479,
+      "output": 186
+    },
+    "mode": "cloud",
+    "provider": "bailian",
+    "id": "qwen3.7-plus",
+    "reasoning": "off",
+    "elapsed_ms": 8554
+  },
+  "result": {
+    "application_no": "IA-APP-26-1104",
+    "customer": "Bluecrest Marine Parts Co.",
+    "special_instructions": [
+      "Packing list is mandatory for every shipment",
+      "Marine engine parts only"
+    ],
+    "advance_usd": 58900,
+    "advance_before_rounding_usd": 58875.0,
+    "binding_cap": "eligible × margin",
+    "caps": {
+      "requested amount": 60000.0,
+      "eligible × margin": 58875.0,
+      "available limit": 350000.0
+    },
+    "eligible_value_usd": 78500.0,
+    "tenor_days": 90,
+    "maturity_date": "2027-02-17",
+    "utilisation": 0.7089,
+    "risk_score": 55,
+    "risk_band": "HIGH",
+    "route": "COMPLIANCE_HOLD -> L1 -> L2 -> L3",
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "flags": [
+      {
+        "id": "T11:OMT-2210:Packing 12400.0 kg vs transport 12950.0 kg",
+        "rule": "T11",
+        "severity": "MAJOR",
+        "detail": "Packing 12400.0 kg vs transport 12950.0 kg",
+        "invoice": "OMT-2210",
+        "points": 10
+      },
+      {
+        "id": "T12:OMT-2210:Unapproved counterparty Ostrana Maritime Trading LLC",
+        "rule": "T12",
+        "severity": "MAJOR",
+        "detail": "Unapproved counterparty Ostrana Maritime Trading LLC",
+        "invoice": "OMT-2210",
+        "points": 15
+      },
+      {
+        "id": "T10::Country risk HIGH",
+        "rule": "T10",
+        "severity": "MAJOR",
+        "detail": "Country risk HIGH",
+        "invoice": "",
+        "points": 30
+      },
+      {
+        "id": "S01::Ostrana Maritime Trading LLC ↔ WL-001 91.30% potential",
+        "rule": "S01",
+        "severity": "MAJOR",
+        "detail": "Ostrana Maritime Trading LLC ↔ WL-001 91.30% potential",
+        "invoice": "",
+        "points": 0
+      }
+    ],
+    "invoices": [
+      {
+        "file": "doc_02.pdf",
+        "invoice_no": "OMT-2210",
+        "counterparty": "Ostrana Maritime Trading LLC",
+        "fx": 1.0,
+        "value_used_usd": 78500.0,
+        "goods": 76000.0,
+        "freight": 2500.0,
+        "eligible_base_usd": 78500.0,
+        "eligible_value_usd": 78500.0,
+        "ineligible": [],
+        "billed": 40.0,
+        "shipped": 40.0,
+        "unit": "UNIT",
+        "shipped_ratio": 1.0,
+        "transport": [
+          {
+            "doc_no": "BL-VEL-30877",
+            "file": "doc_04.pdf",
+            "quantity": 40.0,
+            "unit": "UNIT"
+          }
+        ]
+      }
+    ],
+    "concentration": [
+      {
+        "party": "Ostrana Maritime Trading LLC",
+        "share": 100.0,
+        "warning": true,
+        "amount": 78500.0
+      }
+    ],
+    "prices": {
+      "MARINE-PUMP": 1900.0
+    },
+    "proposed_advance_usd": null,
+    "approved_advance_usd": null
+  },
+  "live": {
+    "timeline": [
+      {
+        "stage": "read",
+        "detail": "5 files · PDF text and image OCR",
+        "ms": 4
+      },
+      {
+        "stage": "classify",
+        "detail": "5 file(s) · text · index_documents",
+        "ms": 84
+      },
+      {
+        "stage": "extract",
+        "detail": "5 files indexed by qwen3.7-plus",
+        "ms": 14844
+      },
+      {
+        "stage": "trade",
+        "detail": "57 fields · 1 invoice(s)",
+        "ms": 14969
+      },
+      {
+        "stage": "risk",
+        "detail": "Country, pricing and watchlist checks",
+        "ms": 14970
+      },
+      {
+        "stage": "finance",
+        "detail": "4 findings before financing · Example policy",
+        "ms": 14970
+      },
+      {
+        "stage": "recommend",
+        "detail": "USD 58,900 · HIGH risk · COMPLIANCE_HOLD -> L1 -> L2 -> L3",
+        "ms": 14970
+      },
+      {
+        "stage": "recommend",
+        "detail": "Trade Review · T11",
+        "ms": 73864
+      },
+      {
+        "stage": "recommend",
+        "detail": "Compliance Review · S01, T10, T12",
+        "ms": 73864
+      },
+      {
+        "stage": "save",
+        "detail": "IA-APP-26-1104 · qwen3.7-plus · saving review",
+        "ms": 82418
+      }
+    ],
+    "investigations": [
+      {
+        "role": "trade_review",
+        "rules": [
+          "T11"
+        ],
+        "model": "qwen3.7-plus",
+        "elapsed": 58893,
+        "usage": {
+          "input": 886,
+          "output": 111
+        },
+        "summary": "Major weight discrepancy: packing list doc_05.pdf shows 12400.0 kg, while transport doc_04.pdf shows 12950.0 kg for invoice OMT-2210. Verify actual shipment weight and update documents to resolve the 550 kg variance before approval.",
+        "sources": [
+          "doc_04.pdf",
+          "doc_05.pdf"
+        ]
+      },
+      {
+        "role": "compliance_review",
+        "rules": [
+          "S01",
+          "T10",
+          "T12"
+        ],
+        "model": "qwen3.7-plus",
+        "elapsed": 55675,
+        "usage": {
+          "input": 1424,
+          "output": 87
+        },
+        "summary": "Ostrana Maritime Trading LLC (Veldra) shows 91.30% potential match to WL-001. Veldra is high-risk. Human must review watchlist similarity and country risk before approval.",
+        "sources": [
+          "watchlist.json",
+          "country_risk.json"
+        ]
+      }
+    ],
+    "usage": {
+      "input": 1479,
+      "output": 186
+    },
+    "recommendation_ms": 8554,
+    "summary": "Application IA-APP-26-1104 for Bluecrest Marine Parts Co. is held at Compliance. The binding cap is determined by eligible value multiplied by margin, resulting in a maximum advance of $58,875 against the requested $60,000. However, approval is blocked by three major findings: a 550 kg weight discrepancy between packing and transport documents for invoice OMT-2210; an unapproved counterparty (Ostrana Maritime Trading LLC) with a 91.30% potential watchlist match; and high country risk associated with Veldra. Next human action requires L1-L3 review to resolve the document variance, validate the counterparty against the watchlist, and assess the high-risk jurisdiction exposure before any advance can be considered.",
+    "model": "qwen3.7-plus",
+    "elapsed": 14759
+  }
+}

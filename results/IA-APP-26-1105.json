@@ -1,0 +1,82 @@
+{
+  "application_no": "IA-APP-26-1105",
+  "customer": "Pinecrest Electronics Ltd",
+  "special_instructions": [],
+  "advance_usd": 0,
+  "advance_before_rounding_usd": 0.0,
+  "binding_cap": "eligible × margin",
+  "caps": {
+    "requested amount": 40000.0,
+    "eligible × margin": 0.0,
+    "available limit": 230000.0
+  },
+  "eligible_value_usd": 0.0,
+  "tenor_days": null,
+  "maturity_date": null,
+  "utilisation": 0.08,
+  "risk_score": 10,
+  "risk_band": "LOW",
+  "route": "DOCS_REQUESTED",
+  "levels": [],
+  "flags": [
+    {
+      "id": "C01::Missing TRANSPORT_DOCUMENT",
+      "rule": "C01",
+      "severity": "CRITICAL",
+      "detail": "Missing TRANSPORT_DOCUMENT",
+      "invoice": "",
+      "points": 0
+    },
+    {
+      "id": "T03::Missing PE-3302",
+      "rule": "T03",
+      "severity": "CRITICAL",
+      "detail": "Missing PE-3302",
+      "invoice": "",
+      "points": 0
+    },
+    {
+      "id": "T04:PE-3301:Stated 32050.00, recomputed 30250.00, goods 30250.00",
+      "rule": "T04",
+      "severity": "MAJOR",
+      "detail": "Stated 32050.00, recomputed 30250.00, goods 30250.00",
+      "invoice": "PE-3301",
+      "points": 10
+    },
+    {
+      "id": "T06:PE-3301:No shipment evidence",
+      "rule": "T06",
+      "severity": "CRITICAL",
+      "detail": "No shipment evidence",
+      "invoice": "PE-3301",
+      "points": 0
+    }
+  ],
+  "invoices": [
+    {
+      "file": "doc_02.png",
+      "invoice_no": "PE-3301",
+      "counterparty": "Zentra Circuit Works Ltd",
+      "fx": 1.0,
+      "value_used_usd": 30250.0,
+      "goods": 30250.0,
+      "freight": 0.0,
+      "eligible_base_usd": 30250.0,
+      "eligible_value_usd": 0.0,
+      "ineligible": [
+        "T06"
+      ],
+      "billed": 2500.0,
+      "shipped": 0.0,
+      "unit": "UNIT",
+      "shipped_ratio": 0.0,
+      "transport": []
+    }
+  ],
+  "concentration": [],
+  "prices": {
+    "ELEC-PCB": 12.1
+  },
+  "proposed_advance_usd": null,
+  "approved_advance_usd": null
+}

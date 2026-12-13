@@ -1,0 +1,61 @@
+{
+  "risk_points": {
+    "MAJOR_flag_default": 10,
+    "MINOR_flag": 0,
+    "counterparty_not_in_approved_list": 15,
+    "country_MEDIUM": 10,
+    "country_HIGH": 30,
+    "price_deviation_30_to_50_pct": 15,
+    "price_deviation_over_50_pct": 30,
+    "exact_duplicate_invoice": 40,
+    "near_duplicate_invoice": 20,
+    "utilisation_after_advance_over_90_pct": 10
+  },
+  "risk_bands": [
+    {
+      "band": "LOW",
+      "min": 0,
+      "max": 19
+    },
+    {
+      "band": "MEDIUM",
+      "min": 20,
+      "max": 44
+    },
+    {
+      "band": "HIGH",
+      "min": 45,
+      "max": null
+    }
+  ],
+  "tiers": [
+    {
+      "level": "L1",
+      "role": "TEAM_LEAD",
+      "required_when": "always"
+    },
+    {
+      "level": "L2",
+      "role": "OPS_MANAGER",
+      "required_when": "advance_usd > 100000 OR risk_band in [MEDIUM, HIGH]"
+    },
+    {
+      "level": "L3",
+      "role": "CREDIT_MANAGER",
+      "required_when": "advance_usd > 300000 OR risk_band == HIGH OR policy_waiver_requested"
+    }
+  ],
+  "compliance_hold_when": [
+    "screening potential or strong match",
+    "any party or port in a HIGH-risk country"
+  ],
+  "auto_reject_when": [
+    "any party or port in a PROHIBITED country",
+    "Compliance confirms a true watchlist match"
+  ],
+  "segregation_of_duties": [
+    "maker cannot approve the same case",
+    "one person may approve only one level of the same case"
+  ],
+  "sla_hours_per_level": 4
+}

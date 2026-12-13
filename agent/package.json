@@ -1,0 +1,11 @@
+{
+  "name": "invoice-advance-agent",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs", "smoke": "node smoke.mjs", "test": "node --test test.mjs" },
+  "dependencies": {
+    "@earendil-works/pi-ai": "1.10.0",
+    "@earendil-works/pi-agent-core": "1.10.0",
+    "@earendil-works/pi-coding-agent": "1.10.0"
+  }
+}

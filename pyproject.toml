@@ -1,0 +1,9 @@
+[project]
+name="invoice-advance"
+version="0.1.0"
+requires-python=">=3.11"
+dependencies=["fastapi","uvicorn","psycopg[binary]","pymupdf","rapidfuzz","python-multipart","httpx","python-dateutil","pillow"]
+[dependency-groups]
+dev=["pytest","ruff","playwright"]
+[tool.pytest.ini_options]
+pythonpath=["."]

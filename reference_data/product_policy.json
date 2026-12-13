@@ -1,0 +1,41 @@
+{
+  "product": "Invoice Advance",
+  "facility_currency": "USD",
+  "max_tenor_days": 180,
+  "grace_days_after_payment_terms": 30,
+  "max_invoice_age_days": 90,
+  "min_advance_usd": 10000,
+  "required_documents": {
+    "IMPORT_PURCHASE": [
+      "APPLICATION",
+      "INVOICE",
+      "PURCHASE_ORDER",
+      "TRANSPORT_DOCUMENT"
+    ],
+    "EXPORT_SALE": [
+      "APPLICATION",
+      "INVOICE",
+      "TRANSPORT_DOCUMENT"
+    ]
+  },
+  "optional_documents": [
+    "PACKING_LIST",
+    "PURCHASE_ORDER (export sale)"
+  ],
+  "tolerances": {
+    "name_match_pass": 0.9,
+    "name_match_review": 0.8,
+    "amount_abs_usd": 1.0,
+    "quantity_pct": 0.02,
+    "weight_pct": 0.02,
+    "po_overrun_pct": 0.02,
+    "price_deviation_warn": 0.3,
+    "price_deviation_high": 0.5,
+    "screening_potential_match": 0.85,
+    "screening_strong_match": 0.95,
+    "near_duplicate_amount_pct": 0.005,
+    "near_duplicate_days": 7,
+    "extraction_confidence_min": 0.8
+  },
+  "name_normalisation": "uppercase; remove punctuation; collapse spaces; drop legal suffixes LTD, LIMITED, CO, COMPANY, LLC, INC, SA, PLC, CORP, CORPORATION; compare with token-sort similarity 0..1"
+}

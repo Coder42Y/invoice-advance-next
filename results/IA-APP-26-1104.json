@@ -1,0 +1,101 @@
+{
+  "application_no": "IA-APP-26-1104",
+  "customer": "Bluecrest Marine Parts Co.",
+  "special_instructions": [
+    "Packing list is mandatory for every shipment",
+    "Marine engine parts only"
+  ],
+  "advance_usd": 58900,
+  "advance_before_rounding_usd": 58875.0,
+  "binding_cap": "eligible × margin",
+  "caps": {
+    "requested amount": 60000.0,
+    "eligible × margin": 58875.0,
+    "available limit": 350000.0
+  },
+  "eligible_value_usd": 78500.0,
+  "tenor_days": 90,
+  "maturity_date": "2027-02-17",
+  "utilisation": 0.7089,
+  "risk_score": 55,
+  "risk_band": "HIGH",
+  "route": "COMPLIANCE_HOLD -> L1 -> L2 -> L3",
+  "levels": [
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "flags": [
+    {
+      "id": "T11:OMT-2210:Packing 12400.0 kg vs transport 12950.0 kg",
+      "rule": "T11",
+      "severity": "MAJOR",
+      "detail": "Packing 12400.0 kg vs transport 12950.0 kg",
+      "invoice": "OMT-2210",
+      "points": 10
+    },
+    {
+      "id": "T12:OMT-2210:Unapproved counterparty Ostrana Maritime Trading LLC",
+      "rule": "T12",
+      "severity": "MAJOR",
+      "detail": "Unapproved counterparty Ostrana Maritime Trading LLC",
+      "invoice": "OMT-2210",
+      "points": 15
+    },
+    {
+      "id": "T10::Country risk HIGH",
+      "rule": "T10",
+      "severity": "MAJOR",
+      "detail": "Country risk HIGH",
+      "invoice": "",
+      "points": 30
+    },
+    {
+      "id": "S01::Ostrana Maritime Trading LLC ↔ WL-001 91.30% potential",
+      "rule": "S01",
+      "severity": "MAJOR",
+      "detail": "Ostrana Maritime Trading LLC ↔ WL-001 91.30% potential",
+      "invoice": "",
+      "points": 0
+    }
+  ],
+  "invoices": [
+    {
+      "file": "doc_02.pdf",
+      "invoice_no": "OMT-2210",
+      "counterparty": "Ostrana Maritime Trading LLC",
+      "fx": 1.0,
+      "value_used_usd": 78500.0,
+      "goods": 76000.0,
+      "freight": 2500.0,
+      "eligible_base_usd": 78500.0,
+      "eligible_value_usd": 78500.0,
+      "ineligible": [],
+      "billed": 40.0,
+      "shipped": 40.0,
+      "unit": "UNIT",
+      "shipped_ratio": 1.0,
+      "transport": [
+        {
+          "doc_no": "BL-VEL-30877",
+          "file": "doc_04.pdf",
+          "quantity": 40.0,
+          "unit": "UNIT"
+        }
+      ]
+    }
+  ],
+  "concentration": [
+    {
+      "party": "Ostrana Maritime Trading LLC",
+      "share": 100.0,
+      "warning": true,
+      "amount": 78500.0
+    }
+  ],
+  "prices": {
+    "MARINE-PUMP": 1900.0
+  },
+  "proposed_advance_usd": null,
+  "approved_advance_usd": null
+}

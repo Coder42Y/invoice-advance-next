@@ -1,0 +1,93 @@
+[
+  {
+    "customer_id": "CUST-1001",
+    "name": "Sunfield Agro Supplies Ltd",
+    "aliases": [
+      "Sunfield Agro Supplies Limited",
+      "Sunfield Agro"
+    ],
+    "country": "Aldoria",
+    "limit_usd": 500000,
+    "outstanding_usd": 120000,
+    "margin_of_financing": 0.8,
+    "allowed_currencies": [
+      "USD",
+      "EUR"
+    ],
+    "max_tenor_days": 120,
+    "approved_counterparties": [
+      "Greenleaf Fertilisers Co.",
+      "Tidewater Grain Traders Ltd"
+    ],
+    "requires_packing_list": false,
+    "special_instructions": [
+      "Agricultural inputs and grain only"
+    ]
+  },
+  {
+    "customer_id": "CUST-1002",
+    "name": "Bluecrest Marine Parts Co.",
+    "aliases": [
+      "Bluecrest Marine Parts Company",
+      "Bluecrest Marine"
+    ],
+    "country": "Aldoria",
+    "limit_usd": 1000000,
+    "outstanding_usd": 650000,
+    "margin_of_financing": 0.75,
+    "allowed_currencies": [
+      "USD"
+    ],
+    "max_tenor_days": null,
+    "approved_counterparties": [
+      "Halvorsen Engine Works Ltd"
+    ],
+    "requires_packing_list": true,
+    "special_instructions": [
+      "Packing list is mandatory for every shipment",
+      "Marine engine parts only"
+    ]
+  },
+  {
+    "customer_id": "CUST-1003",
+    "name": "Northgate Textiles Ltd",
+    "aliases": [
+      "Northgate Textiles Limited"
+    ],
+    "country": "Aldoria",
+    "limit_usd": 300000,
+    "outstanding_usd": 40000,
+    "margin_of_financing": 0.85,
+    "allowed_currencies": [
+      "USD",
+      "EUR"
+    ],
+    "max_tenor_days": null,
+    "approved_counterparties": [
+      "Marlowe Apparel Co.",
+      "Riverside Garments Ltd"
+    ],
+    "requires_packing_list": false,
+    "special_instructions": []
+  },
+  {
+    "customer_id": "CUST-1004",
+    "name": "Pinecrest Electronics Ltd",
+    "aliases": [
+      "Pinecrest Electronics Limited"
+    ],
+    "country": "Aldoria",
+    "limit_usd": 250000,
+    "outstanding_usd": 20000,
+    "margin_of_financing": 0.8,
+    "allowed_currencies": [
+      "USD"
+    ],
+    "max_tenor_days": 90,
+    "approved_counterparties": [
+      "Zentra Circuit Works Ltd"
+    ],
+    "requires_packing_list": false,
+    "special_instructions": []
+  }
+]

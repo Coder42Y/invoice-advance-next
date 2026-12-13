@@ -1,0 +1,2729 @@
+{
+  "docs": [
+    {
+      "case_id": "CASE-002",
+      "file": "doc_01.pdf",
+      "sha": "3b008b3cecd01b717ad65797fab26d1601d04f73b5c10a90e0c9f179e284f95e",
+      "doc_type": "APPLICATION",
+      "type_confidence": 0.98,
+      "fields": {
+        "application_no": {
+          "raw": "IA-APP-26-1102",
+          "source_text": "IA-APP-26-1102",
+          "value": "IA-APP-26-1102",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13780648263728437,
+            0.4773040486537725,
+            0.15249486316837715
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "customer_id": {
+          "raw": "CUST-1003",
+          "source_text": "CUST-1003",
+          "value": "CUST-1003",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.18056742505648665,
+            0.44703565417597363,
+            0.19525580558757943
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "applicant_name": {
+          "raw": "Northgate Textiles Ltd",
+          "source_text": "Northgate Textiles Ltd",
+          "value": "Northgate Textiles Ltd",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2019478962660878,
+            0.5151167410626172,
+            0.2166362767971806
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "goods_description": {
+          "raw": "Combed cotton yarn",
+          "source_text": "Combed cotton yarn",
+          "value": "Combed cotton yarn",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2660893098948912,
+            0.5033541491613602,
+            0.28077769042598405
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "signatory_name": {
+          "raw": "Ravi Menon, Director",
+          "source_text": "Ravi Menon, Director",
+          "value": "Ravi Menon, Director",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.45537111551349974,
+            0.5092052236261784,
+            0.4700594960445925
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "application_date": {
+          "raw": "19 Nov 2026",
+          "source_text": "19 Nov 2026",
+          "value": "2026-11-19",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.15918695384688553,
+            0.4529472228787157,
+            0.1738753343779783
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "transaction_type": {
+          "raw": "[ ] Import / purchase financing [X] Export / sales financing",
+          "source_text": "[ ] Import / purchase financing [X] Export / sales financing",
+          "value": "EXPORT_SALE",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.22332836747568896,
+            0.7495829229892972,
+            0.23801674800678174
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "counterparties": {
+          "raw": "Marlowe Apparel Co.; Riverside Garments Ltd",
+          "source_text": "Marlowe Apparel Co.; Riverside Garments Ltd",
+          "value": [
+            "Marlowe Apparel Co.",
+            "Riverside Garments Ltd"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2447088386852901,
+            0.6755751951067339,
+            0.25939721921638287
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "invoice_numbers": {
+          "raw": "NT-24017, NT-24018, NT-24019",
+          "source_text": "NT-24017, NT-24018, NT-24019",
+          "value": [
+            "NT-24017",
+            "NT-24018",
+            "NT-24019"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2874697811044924,
+            0.5856924462690691,
+            0.3021581616355852
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "requested_currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.3088502704385435,
+            0.39913854667207355,
+            0.3235386509696363
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "requested_amount": {
+          "raw": "190,000.00",
+          "source_text": "190,000.00",
+          "value": 190000.0,
+          "page": 1,
+          "bbox": [
+            0.4033416401833488,
+            0.3088502704385435,
+            0.4789973746526067,
+            0.3235386509696363
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "requested_tenor_days": {
+          "raw": "90",
+          "source_text": "90",
+          "value": 90,
+          "page": 1,
+          "bbox": [
+            0.4117478272058993,
+            0.3088502704385435,
+            0.42856020125100036,
+            0.3235386509696363
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "signed": {
+          "raw": "/signed/",
+          "source_text": "/signed/",
+          "value": true,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.4768050176017409,
+            0.4201691377879308,
+            0.49127960212047367
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_02.pdf",
+      "sha": "b113e1c3b4d220b43588dc3f702d2d3f44e094a17b89d3cbf3355c9bc0393fb1",
+      "doc_type": "INVOICE",
+      "type_confidence": 0.98,
+      "fields": {
+        "invoice_no": {
+          "raw": "NT-24017",
+          "source_text": "NT-24017",
+          "value": "NT-24017",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7302352251795474,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "invoice_date": {
+          "raw": "28 Oct 2026",
+          "source_text": "28 Oct 2026",
+          "value": "2026-10-28",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7453845203447761,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "seller": {
+          "raw": "Northgate Textiles Limited",
+          "source_text": "Northgate Textiles Limited",
+          "value": "Northgate Textiles Limited",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.29518245421021955,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "buyer": {
+          "raw": "Marlowe Apparel Co.",
+          "source_text": "Marlowe Apparel Co.",
+          "value": "Marlowe Apparel Co.",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.25485996865578214,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "lines": {
+          "raw": "1     Combed cotton yarn Ne 30/1, ring-spun                    20,000          KG                3.10          62,000.00",
+          "source_text": "1     Combed cotton yarn Ne 30/1, ring-spun                    20,000          KG                3.10          62,000.00",
+          "value": [
+            {
+              "description": "Combed cotton yarn Ne 30/1, ring-spun",
+              "qty": 20000.0,
+              "unit": "KG",
+              "unit_price": 3.1,
+              "amount": 62000.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.30415292047962805,
+            0.11325663296248999,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Combed cotton yarn Ne 30/1, ring-spun                    20,000          KG                3.10          62,000.00",
+              "bbox": [
+                0.5176837986690243,
+                0.30415292047962805,
+                0.5613493598633035,
+                0.31802530202221013
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "EUR",
+          "source_text": "EUR",
+          "value": "EUR",
+          "page": 1,
+          "bbox": [
+            0.7171998447656335,
+            0.2827724673944769,
+            0.7473429956644088,
+            0.296644830812609
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "po_ref": {
+          "raw": "-",
+          "source_text": "-",
+          "value": "-",
+          "page": 1,
+          "bbox": [
+            0.6831696314824318,
+            0.13404674672647057,
+            0.6882042900667948,
+            0.14873513631978838
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "incoterm": {
+          "raw": "FOB Port Aldor",
+          "source_text": "FOB Port Aldor",
+          "value": "FOB Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7655231034159251,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "payment_terms_days": {
+          "raw": "90",
+          "source_text": "90",
+          "value": 90,
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.21956863156487516,
+            0.679828298896903,
+            0.23425701209596794
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "due_date": {
+          "raw": "26 Jan 2027",
+          "source_text": "26 Jan 2027",
+          "value": "2027-01-26",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.24094910277447631,
+            0.7462311833441932,
+            0.25563748330556907
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "stated_total": {
+          "raw": "62,000.00",
+          "source_text": "62,000.00",
+          "value": 62000.0,
+          "page": 1,
+          "bbox": [
+            0.8311691434272241,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "stated_subtotal": {
+          "raw": "62,000.00",
+          "source_text": "62,000.00",
+          "value": 62000.0,
+          "page": 1,
+          "bbox": [
+            0.8311691434272241,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "tax": {
+          "raw": "0.00",
+          "source_text": "0.00",
+          "value": 0.0,
+          "page": 1,
+          "bbox": [
+            0.8668955536222462,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "seller_country": {
+          "raw": "Aldoria",
+          "source_text": "Aldoria",
+          "value": "Aldoria",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.09226785950680326,
+            0.15236793928429165,
+            0.10695624910012105
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "buyer_country": {
+          "raw": "Brevonia",
+          "source_text": "Brevonia",
+          "value": "Brevonia",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.17324427727740602,
+            0.16497721981811742,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_03.pdf",
+      "sha": "283ba07f6c2989fbb6485dd5285bf4001318f58668014cdd4f0bf40862faaa40",
+      "doc_type": "INVOICE",
+      "type_confidence": 0.98,
+      "fields": {
+        "invoice_no": {
+          "raw": "NT-24018",
+          "source_text": "NT-24018",
+          "value": "NT-24018",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7302352251795474,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "invoice_date": {
+          "raw": "03 Nov 2026",
+          "source_text": "03 Nov 2026",
+          "value": "2026-11-03",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7487409252234827,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "seller": {
+          "raw": "Northgate Textiles Ltd",
+          "source_text": "Northgate Textiles Ltd",
+          "value": "Northgate Textiles Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.26492923455820494,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "buyer": {
+          "raw": "Marlowe Apparel Co.",
+          "source_text": "Marlowe Apparel Co.",
+          "value": "Marlowe Apparel Co.",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.25485996865578214,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "lines": {
+          "raw": "1     Combed cotton yarn Ne 40/1, compact                      15,000          KG                3.30            49,500.00",
+          "source_text": "1     Combed cotton yarn Ne 40/1, compact                      15,000          KG                3.30            49,500.00",
+          "value": [
+            {
+              "description": "Combed cotton yarn Ne 40/1, compact",
+              "qty": 15000.0,
+              "unit": "KG",
+              "unit_price": 3.3,
+              "amount": 49500.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.30415292047962805,
+            0.11325663296248999,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Combed cotton yarn Ne 40/1, compact                      15,000          KG                3.30            49,500.00",
+              "bbox": [
+                0.5176837986690243,
+                0.30415292047962805,
+                0.5613493598633035,
+                0.31802530202221013
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.7171998447656335,
+            0.2827724673944769,
+            0.7473429956644088,
+            0.296644830812609
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "po_ref": {
+          "raw": "-",
+          "source_text": "-",
+          "value": "-",
+          "page": 1,
+          "bbox": [
+            0.6831696314824318,
+            0.13404674672647057,
+            0.6882042900667948,
+            0.14873513631978838
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "incoterm": {
+          "raw": "CFR Brevon Harbour",
+          "source_text": "CFR Brevon Harbour",
+          "value": "CFR Brevon Harbour",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.8049989259709454,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "payment_terms_days": {
+          "raw": "60",
+          "source_text": "60",
+          "value": 60,
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.21956863156487516,
+            0.679828298896903,
+            0.23425701209596794
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "due_date": {
+          "raw": "02 Jan 2027",
+          "source_text": "02 Jan 2027",
+          "value": "2027-01-02",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.24094910277447631,
+            0.7462311833441932,
+            0.25563748330556907
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "stated_total": {
+          "raw": "50,000.00",
+          "source_text": "50,000.00",
+          "value": 50000.0,
+          "page": 1,
+          "bbox": [
+            0.7714286226948748,
+            0.399731410150359,
+            0.8386781701415822,
+            0.4144197906814518
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "stated_subtotal": {
+          "raw": "49,500.00",
+          "source_text": "49,500.00",
+          "value": 49500.0,
+          "page": 1,
+          "bbox": [
+            0.8311691434272241,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "freight": {
+          "raw": "500.00",
+          "source_text": "500.00",
+          "value": 500.0,
+          "page": 1,
+          "bbox": [
+            0.8510171490911254,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "tax": {
+          "raw": "0.00",
+          "source_text": "0.00",
+          "value": 0.0,
+          "page": 1,
+          "bbox": [
+            0.8668955536222462,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "seller_country": {
+          "raw": "Aldoria",
+          "source_text": "Aldoria",
+          "value": "Aldoria",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.09226785950680326,
+            0.15236793928429165,
+            0.10695624910012105
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "buyer_country": {
+          "raw": "Brevonia",
+          "source_text": "Brevonia",
+          "value": "Brevonia",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.17324427727740602,
+            0.16497721981811742,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_04.pdf",
+      "sha": "b0ad66ce059d51e6ae88d982d8e3c1f6f6d3b775086456b85098e13c401a50f2",
+      "doc_type": "INVOICE",
+      "type_confidence": 0.98,
+      "fields": {
+        "invoice_no": {
+          "raw": "NT-24019",
+          "source_text": "NT-24019",
+          "value": "NT-24019",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7302352251795474,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "invoice_date": {
+          "raw": "06 Nov 2026",
+          "source_text": "06 Nov 2026",
+          "value": "2026-11-06",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7487409252234827,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "seller": {
+          "raw": "Northgate Textiles Ltd",
+          "source_text": "Northgate Textiles Ltd",
+          "value": "Northgate Textiles Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.26492923455820494,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "buyer": {
+          "raw": "Riverside Garments Ltd",
+          "source_text": "Riverside Garments Ltd",
+          "value": "Riverside Garments Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.27587543621215843,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "lines": {
+          "raw": "1     Combed cotton yarn Ne 30/1, ring-spun                    30,000          KG                3.25          97,500.00",
+          "source_text": "1     Combed cotton yarn Ne 30/1, ring-spun                    30,000          KG                3.25          97,500.00",
+          "value": [
+            {
+              "description": "Combed cotton yarn Ne 30/1, ring-spun",
+              "qty": 30000.0,
+              "unit": "KG",
+              "unit_price": 3.25,
+              "amount": 97500.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.30415292047962805,
+            0.11325663296248999,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Combed cotton yarn Ne 30/1, ring-spun                    30,000          KG                3.25          97,500.00",
+              "bbox": [
+                0.5176837986690243,
+                0.30415292047962805,
+                0.5613493598633035,
+                0.31802530202221013
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.7171998447656335,
+            0.2827724673944769,
+            0.7473429956644088,
+            0.296644830812609
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "po_ref": {
+          "raw": "RG-PO-4471",
+          "source_text": "RG-PO-4471",
+          "value": "RG-PO-4471",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.7512355948095943,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "incoterm": {
+          "raw": "FOB Port Aldor",
+          "source_text": "FOB Port Aldor",
+          "value": "FOB Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.7655231034159251,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "payment_terms_days": {
+          "raw": "90",
+          "source_text": "90",
+          "value": 90,
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.21956863156487516,
+            0.679828298896903,
+            0.23425701209596794
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "due_date": {
+          "raw": "04 Feb 2027",
+          "source_text": "04 Feb 2027",
+          "value": "2027-02-04",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.24094910277447631,
+            0.7479093857835465,
+            0.25563748330556907
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "stated_total": {
+          "raw": "97,500.00",
+          "source_text": "97,500.00",
+          "value": 97500.0,
+          "page": 1,
+          "bbox": [
+            0.8311691434272241,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "stated_subtotal": {
+          "raw": "97,500.00",
+          "source_text": "97,500.00",
+          "value": 97500.0,
+          "page": 1,
+          "bbox": [
+            0.8311691434272241,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "tax": {
+          "raw": "0.00",
+          "source_text": "0.00",
+          "value": 0.0,
+          "page": 1,
+          "bbox": [
+            0.8668955536222462,
+            0.30415292047962805,
+            0.8946828128180113,
+            0.31802530202221013
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "seller_country": {
+          "raw": "Aldoria",
+          "source_text": "Aldoria",
+          "value": "Aldoria",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.09226785950680326,
+            0.15236793928429165,
+            0.10695624910012105
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "buyer_country": {
+          "raw": "Brevonia",
+          "source_text": "Brevonia",
+          "value": "Brevonia",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.17324427727740602,
+            0.16497721981811742,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_05.pdf",
+      "sha": "b5ecc2ac88dc6988b5c97e1d68cafe8febebb3fa7f4c1b707660bd31c58a3169",
+      "doc_type": "PURCHASE_ORDER",
+      "type_confidence": 0.98,
+      "fields": {
+        "po_no": {
+          "raw": "RG-PO-4471",
+          "source_text": "RG-PO-4471",
+          "value": "RG-PO-4471",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.13404674672647057,
+            0.7512355948095943,
+            0.14873513631978838
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "po_date": {
+          "raw": "20 Oct 2026",
+          "source_text": "20 Oct 2026",
+          "value": "2026-10-20",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.15542721793607173,
+            0.7453845203447761,
+            0.1701155984671645
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "buyer": {
+          "raw": "Riverside Garments Ltd",
+          "source_text": "Riverside Garments Ltd",
+          "value": "Riverside Garments Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.27587543621215843,
+            0.0785344743713752
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "seller": {
+          "raw": "Northgate Textiles Ltd",
+          "source_text": "Northgate Textiles Ltd",
+          "value": "Northgate Textiles Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.14479044039658617,
+            0.26492923455820494,
+            0.15951089214197794
+          ],
+          "confidence": 1,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "lines": {
+          "raw": "1     Cotton yarn Ne 30/1                                      30,000           KG                3.25         97,500.00",
+          "source_text": "1     Cotton yarn Ne 30/1                                      30,000           KG                3.25         97,500.00",
+          "value": [
+            {
+              "description": "Cotton yarn Ne 30/1",
+              "qty": 30000.0,
+              "unit": "KG",
+              "unit_price": 3.25,
+              "amount": 97500.0
+            }
+          ],
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.2613919961848758,
+            0.11325663296248999,
+            0.2752643596030078
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          },
+          "fragments": [
+            {
+              "page": 1,
+              "source_text": "1     Cotton yarn Ne 30/1                                      30,000           KG                3.25         97,500.00",
+              "bbox": [
+                0.5176837986690243,
+                0.2613919961848758,
+                0.5613493598633035,
+                0.2752643596030078
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "raw": "USD",
+          "source_text": "USD",
+          "value": "USD",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.17680768914567288,
+            0.6949322233836888,
+            0.19149606967676566
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "total": {
+          "raw": "97,500.00",
+          "source_text": "97,500.00",
+          "value": 97500.0,
+          "page": 1,
+          "bbox": [
+            0.8311691434272241,
+            0.2613919961848758,
+            0.8946828128180113,
+            0.2752643596030078
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "delivery_terms": {
+          "raw": "FOB Port Aldor, two lots acceptable",
+          "source_text": "FOB Port Aldor, two lots acceptable",
+          "value": "FOB Port Aldor, two lots acceptable",
+          "page": 1,
+          "bbox": [
+            0.6630159248518019,
+            0.198188160355274,
+            0.902501641803364,
+            0.21287654088636682
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_06.pdf",
+      "sha": "bcc23125695857aee199384f530e40cc9301ea15b5d580a0693a99a6c3c822ef",
+      "doc_type": "TRANSPORT_DOCUMENT",
+      "type_confidence": 0.98,
+      "fields": {
+        "doc_no": {
+          "raw": "BL-ALD-55012",
+          "source_text": "BL-ALD-55012",
+          "value": "BL-ALD-55012",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13048333485820374,
+            0.46721960792556544,
+            0.14517172445152152
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "shipper": {
+          "raw": "Northgate Textiles Ltd",
+          "source_text": "Northgate Textiles Ltd",
+          "value": "Northgate Textiles Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.26492923455820494,
+            0.0785344743713752
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "consignee": {
+          "raw": "Marlowe Apparel Co.",
+          "source_text": "Marlowe Apparel Co.",
+          "value": "Marlowe Apparel Co.",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.17324427727740602,
+            0.5083736841862423,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "port_of_loading": {
+          "raw": "Port Aldor",
+          "source_text": "Port Aldor",
+          "value": "Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2160052196966083,
+            0.4344415228347805,
+            0.23069360022770108
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "port_of_discharge": {
+          "raw": "Brevon Harbour",
+          "source_text": "Brevon Harbour",
+          "value": "Brevon Harbour",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.23738569090620945,
+            0.4739325202155851,
+            0.25207407143730226
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "vessel": {
+          "raw": "MV Tern Island",
+          "source_text": "MV Tern Island",
+          "value": "MV Tern Island",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.19462474848700717,
+            0.4697293498048548,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "goods_description": {
+          "raw": "Cotton yarn on cones, 400 bales",
+          "source_text": "Cotton yarn on cones, 400 bales",
+          "value": "Cotton yarn on cones, 400 bales",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.30152710453501286,
+            0.5848911539480949,
+            0.3162155031905557
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "doc_kind": {
+          "raw": "BILL OF LADING",
+          "source_text": "BILL OF LADING",
+          "value": "BILL OF LADING",
+          "page": 1,
+          "bbox": [
+            0.5576983275393866,
+            0.06331513807713506,
+            0.7592856860892474,
+            0.08784923640242137
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "shipment_date": {
+          "raw": "30 Oct 2026",
+          "source_text": "30 Oct 2026",
+          "value": "2026-10-30",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2587661621158106,
+            0.4495908180000092,
+            0.2734545426469034
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "invoice_refs": {
+          "raw": "NT-24017",
+          "source_text": "NT-24017",
+          "value": [
+            "NT-24017"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.28014663332541173,
+            0.4344415228347805,
+            0.2948350138565045
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "quantity": {
+          "raw": "20,000",
+          "source_text": "20,000",
+          "value": 20000.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.32290759386906404,
+            0.4134562767642145,
+            0.3375959744001568
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "unit": {
+          "raw": "KG",
+          "source_text": "KG",
+          "value": "KG",
+          "page": 1,
+          "bbox": [
+            0.4176593702754897,
+            0.32290759386906404,
+            0.43950642853810545,
+            0.3375959744001568
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "gross_weight_kg": {
+          "raw": "20,800",
+          "source_text": "20,800",
+          "value": 20800.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.34428806507866516,
+            0.4134562767642145,
+            0.358976445609758
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_07.pdf",
+      "sha": "a00e8df5065cdaf9c6ad71d3d5ab6204ac71e7694591e3a9234f8b5d5a3ce75b",
+      "doc_type": "TRANSPORT_DOCUMENT",
+      "type_confidence": 0.98,
+      "fields": {
+        "doc_no": {
+          "raw": "BL-ALD-55087",
+          "source_text": "BL-ALD-55087",
+          "value": "BL-ALD-55087",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13048333485820374,
+            0.46721960792556544,
+            0.14517172445152152
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "shipper": {
+          "raw": "Northgate Textiles Ltd",
+          "source_text": "Northgate Textiles Ltd",
+          "value": "Northgate Textiles Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.26492923455820494,
+            0.0785344743713752
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "consignee": {
+          "raw": "Marlowe Apparel Co.",
+          "source_text": "Marlowe Apparel Co.",
+          "value": "Marlowe Apparel Co.",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.17324427727740602,
+            0.5083736841862423,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "port_of_loading": {
+          "raw": "Port Aldor",
+          "source_text": "Port Aldor",
+          "value": "Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2160052196966083,
+            0.4344415228347805,
+            0.23069360022770108
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "port_of_discharge": {
+          "raw": "Brevon Harbour",
+          "source_text": "Brevon Harbour",
+          "value": "Brevon Harbour",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.23738569090620945,
+            0.4739325202155851,
+            0.25207407143730226
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "vessel": {
+          "raw": "MV Tern Island",
+          "source_text": "MV Tern Island",
+          "value": "MV Tern Island",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.19462474848700717,
+            0.4697293498048548,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "goods_description": {
+          "raw": "Cotton yarn on cones, 300 bales",
+          "source_text": "Cotton yarn on cones, 300 bales",
+          "value": "Cotton yarn on cones, 300 bales",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.30152710453501286,
+            0.5848911539480949,
+            0.3162155031905557
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "doc_kind": {
+          "raw": "BILL OF LADING",
+          "source_text": "BILL OF LADING",
+          "value": "BILL OF LADING",
+          "page": 1,
+          "bbox": [
+            0.5576983275393866,
+            0.06331513807713506,
+            0.7592856860892474,
+            0.08784923640242137
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "shipment_date": {
+          "raw": "04 Nov 2026",
+          "source_text": "04 Nov 2026",
+          "value": "2026-11-04",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2587661621158106,
+            0.4529472228787157,
+            0.2734545426469034
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "invoice_refs": {
+          "raw": "NT-24018",
+          "source_text": "NT-24018",
+          "value": [
+            "NT-24018"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.28014663332541173,
+            0.4344415228347805,
+            0.2948350138565045
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "quantity": {
+          "raw": "15,000",
+          "source_text": "15,000",
+          "value": 15000.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.32290759386906404,
+            0.4134562767642145,
+            0.3375959744001568
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "unit": {
+          "raw": "KG",
+          "source_text": "KG",
+          "value": "KG",
+          "page": 1,
+          "bbox": [
+            0.4176593702754897,
+            0.32290759386906404,
+            0.43950642853810545,
+            0.3375959744001568
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "gross_weight_kg": {
+          "raw": "15,600",
+          "source_text": "15,600",
+          "value": 15600.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.34428806507866516,
+            0.4134562767642145,
+            0.358976445609758
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_08.pdf",
+      "sha": "6f98777d6e4c82f06f8200f7f07f1dd364c73a3e2cc78ee61000f0f0bb348542",
+      "doc_type": "TRANSPORT_DOCUMENT",
+      "type_confidence": 0.98,
+      "fields": {
+        "doc_no": {
+          "raw": "DN-NT-9031",
+          "source_text": "DN-NT-9031",
+          "value": "DN-NT-9031",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13048333485820374,
+            0.45290185220027285,
+            0.14517172445152152
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "shipper": {
+          "raw": "Northgate Textiles Ltd",
+          "source_text": "Northgate Textiles Ltd",
+          "value": "Northgate Textiles Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.26492923455820494,
+            0.0785344743713752
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "consignee": {
+          "raw": "Riverside Garments Ltd",
+          "source_text": "Riverside Garments Ltd",
+          "value": "Riverside Garments Ltd",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.17324427727740602,
+            0.5260175464049761,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "port_of_loading": {
+          "raw": "Port Aldor",
+          "source_text": "Port Aldor",
+          "value": "Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2160052196966083,
+            0.4344415228347805,
+            0.23069360022770108
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "port_of_discharge": {
+          "raw": "Brevon Harbour",
+          "source_text": "Brevon Harbour",
+          "value": "Brevon Harbour",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.23738569090620945,
+            0.4739325202155851,
+            0.25207407143730226
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "vessel": {
+          "raw": "MV Sea Lark",
+          "source_text": "MV Sea Lark",
+          "value": "MV Sea Lark",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.19462474848700717,
+            0.45461035302489133,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "goods_description": {
+          "raw": "Cotton yarn, lot 1 of 2",
+          "source_text": "Cotton yarn, lot 1 of 2",
+          "value": "Cotton yarn, lot 1 of 2",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.30152710453501286,
+            0.5117754597433917,
+            0.3162155031905557
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "doc_kind": {
+          "raw": "DELIVERY NOTE",
+          "source_text": "DELIVERY NOTE",
+          "value": "DELIVERY NOTE",
+          "page": 1,
+          "bbox": [
+            0.5576983275393866,
+            0.06331513807713506,
+            0.7607219628432087,
+            0.08784923640242137
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "shipment_date": {
+          "raw": "08 Nov 2026",
+          "source_text": "08 Nov 2026",
+          "value": "2026-11-08",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2587661621158106,
+            0.4529472228787157,
+            0.2734545426469034
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "invoice_refs": {
+          "raw": "NT-24019",
+          "source_text": "NT-24019",
+          "value": [
+            "NT-24019"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.28014663332541173,
+            0.4344415228347805,
+            0.2948350138565045
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "quantity": {
+          "raw": "18,000",
+          "source_text": "18,000",
+          "value": 18000.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.32290759386906404,
+            0.4134562767642145,
+            0.3375959744001568
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "unit": {
+          "raw": "KG",
+          "source_text": "KG",
+          "value": "KG",
+          "page": 1,
+          "bbox": [
+            0.4176593702754897,
+            0.32290759386906404,
+            0.43950642853810545,
+            0.3375959744001568
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "gross_weight_kg": {
+          "raw": "18,700",
+          "source_text": "18,700",
+          "value": 18700.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.34428806507866516,
+            0.4134562767642145,
+            0.358976445609758
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_09.pdf",
+      "sha": "6d3136b323766ae975d787f2bd60c883e01d9ce29fc0a883657806f32a067237",
+      "doc_type": "TRANSPORT_DOCUMENT",
+      "type_confidence": 0.98,
+      "fields": {
+        "doc_no": {
+          "raw": "DN-NT-9044",
+          "source_text": "DN-NT-9044",
+          "value": "DN-NT-9044",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.13048333485820374,
+            0.45290185220027285,
+            0.14517172445152152
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "shipper": {
+          "raw": "Northgate Textiles Ltd",
+          "source_text": "Northgate Textiles Ltd",
+          "value": "Northgate Textiles Ltd",
+          "page": 1,
+          "bbox": [
+            0.10531745633008117,
+            0.06381401809487092,
+            0.26492923455820494,
+            0.0785344743713752
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "consignee": {
+          "raw": "Riverside Garments Ltd",
+          "source_text": "Riverside Garments Ltd",
+          "value": "Riverside Garments Ltd",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.17324427727740602,
+            0.5260175464049761,
+            0.1879326578084988
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "port_of_loading": {
+          "raw": "Port Aldor",
+          "source_text": "Port Aldor",
+          "value": "Port Aldor",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2160052196966083,
+            0.4344415228347805,
+            0.23069360022770108
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "port_of_discharge": {
+          "raw": "Brevon Harbour",
+          "source_text": "Brevon Harbour",
+          "value": "Brevon Harbour",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.23738569090620945,
+            0.4739325202155851,
+            0.25207407143730226
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "vessel": {
+          "raw": "MV Sea Lark",
+          "source_text": "MV Sea Lark",
+          "value": "MV Sea Lark",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.19462474848700717,
+            0.45461035302489133,
+            0.20931312901809995
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "goods_description": {
+          "raw": "Cotton yarn, lot 2 of 2",
+          "source_text": "Cotton yarn, lot 2 of 2",
+          "value": "Cotton yarn, lot 2 of 2",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.30152710453501286,
+            0.5117754597433917,
+            0.3162155031905557
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "doc_kind": {
+          "raw": "DELIVERY NOTE",
+          "source_text": "DELIVERY NOTE",
+          "value": "DELIVERY NOTE",
+          "page": 1,
+          "bbox": [
+            0.5576983275393866,
+            0.06331513807713506,
+            0.7607219628432087,
+            0.08784923640242137
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "shipment_date": {
+          "raw": "12 Nov 2026",
+          "source_text": "12 Nov 2026",
+          "value": "2026-11-12",
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.2587661621158106,
+            0.4529472228787157,
+            0.2734545426469034
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "invoice_refs": {
+          "raw": "NT-24019",
+          "source_text": "NT-24019",
+          "value": [
+            "NT-24019"
+          ],
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.28014663332541173,
+            0.4344415228347805,
+            0.2948350138565045
+          ],
+          "confidence": 0.95,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "quantity": {
+          "raw": "9,000",
+          "source_text": "9,000",
+          "value": 9000.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.32290759386906404,
+            0.40505008974166395,
+            0.3375959744001568
+          ],
+          "confidence": 1,
+          "critical": true,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": true
+          }
+        },
+        "unit": {
+          "raw": "KG",
+          "source_text": "KG",
+          "value": "KG",
+          "page": 1,
+          "bbox": [
+            0.40925318325293925,
+            0.32290759386906404,
+            0.431100241515555,
+            0.3375959744001568
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        },
+        "gross_weight_kg": {
+          "raw": "9,350",
+          "source_text": "9,350",
+          "value": 9350.0,
+          "page": 1,
+          "bbox": [
+            0.367222222507035,
+            0.34428806507866516,
+            0.40505008974166395,
+            0.358976445609758
+          ],
+          "confidence": 0.95,
+          "critical": false,
+          "signals": {
+            "source": "PDF",
+            "located": true,
+            "agreement": null
+          }
+        }
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "file": "doc_10.pdf",
+      "sha": "7556f5acb7964177f28c5ff3f1ea6f564c4ef34bfaca3eae94e511dc9d331ebe",
+      "doc_type": "UNKNOWN",
+      "type_confidence": 0.98,
+      "fields": {}
+    }
+  ],
+  "full": false,
+  "batches": [
+    {
+      "data": {
+        "documents": [
+          {
+            "index": 1,
+            "doc_type": "APPLICATION",
+            "title": "Invoice Advance - Financing Request Form",
+            "identifier": "IA-APP-26-1102",
+            "amount": "190000.00",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_01.pdf",
+            "sha": "3b008b3cecd01b717ad65797fab26d1601d04f73b5c10a90e0c9f179e284f95e"
+          },
+          {
+            "index": 2,
+            "doc_type": "INVOICE",
+            "title": "COMMERCIAL INVOICE",
+            "identifier": "NT-24017",
+            "amount": "62000.00",
+            "seller": "Northgate Textiles Limited",
+            "buyer": "Marlowe Apparel Co.",
+            "file": "doc_02.pdf",
+            "sha": "b113e1c3b4d220b43588dc3f702d2d3f44e094a17b89d3cbf3355c9bc0393fb1"
+          },
+          {
+            "index": 3,
+            "doc_type": "INVOICE",
+            "title": "COMMERCIAL INVOICE",
+            "identifier": "NT-24018",
+            "amount": "50000.00",
+            "seller": "Northgate Textiles Ltd",
+            "buyer": "Marlowe Apparel Co.",
+            "file": "doc_03.pdf",
+            "sha": "283ba07f6c2989fbb6485dd5285bf4001318f58668014cdd4f0bf40862faaa40"
+          },
+          {
+            "index": 4,
+            "doc_type": "INVOICE",
+            "title": "COMMERCIAL INVOICE",
+            "identifier": "NT-24019",
+            "amount": "97500.00",
+            "seller": "Northgate Textiles Ltd",
+            "buyer": "Riverside Garments Ltd",
+            "file": "doc_04.pdf",
+            "sha": "b0ad66ce059d51e6ae88d982d8e3c1f6f6d3b775086456b85098e13c401a50f2"
+          },
+          {
+            "index": 5,
+            "doc_type": "PURCHASE_ORDER",
+            "title": "PURCHASE ORDER",
+            "identifier": "RG-PO-4471",
+            "amount": "97500.00",
+            "seller": "Northgate Textiles Ltd",
+            "buyer": "Riverside Garments Ltd",
+            "file": "doc_05.pdf",
+            "sha": "b5ecc2ac88dc6988b5c97e1d68cafe8febebb3fa7f4c1b707660bd31c58a3169"
+          },
+          {
+            "index": 6,
+            "doc_type": "TRANSPORT_DOCUMENT",
+            "title": "BILL OF LADING",
+            "identifier": "BL-ALD-55012",
+            "amount": "20000",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_06.pdf",
+            "sha": "bcc23125695857aee199384f530e40cc9301ea15b5d580a0693a99a6c3c822ef"
+          },
+          {
+            "index": 7,
+            "doc_type": "TRANSPORT_DOCUMENT",
+            "title": "BILL OF LADING",
+            "identifier": "BL-ALD-55087",
+            "amount": "15000",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_07.pdf",
+            "sha": "a00e8df5065cdaf9c6ad71d3d5ab6204ac71e7694591e3a9234f8b5d5a3ce75b"
+          },
+          {
+            "index": 8,
+            "doc_type": "TRANSPORT_DOCUMENT",
+            "title": "DELIVERY NOTE",
+            "identifier": "DN-NT-9031",
+            "amount": "18000",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_08.pdf",
+            "sha": "6f98777d6e4c82f06f8200f7f07f1dd364c73a3e2cc78ee61000f0f0bb348542"
+          },
+          {
+            "index": 9,
+            "doc_type": "TRANSPORT_DOCUMENT",
+            "title": "DELIVERY NOTE",
+            "identifier": "DN-NT-9044",
+            "amount": "9000",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_09.pdf",
+            "sha": "6d3136b323766ae975d787f2bd60c883e01d9ce29fc0a883657806f32a067237"
+          },
+          {
+            "index": 10,
+            "doc_type": "UNKNOWN",
+            "title": "Northgate Textiles - Spring Collection 2027",
+            "identifier": "",
+            "amount": "",
+            "seller": "",
+            "buyer": "",
+            "file": "doc_10.pdf",
+            "sha": "7556f5acb7964177f28c5ff3f1ea6f564c4ef34bfaca3eae94e511dc9d331ebe"
+          }
+        ]
+      },
+      "usage": {
+        "input": 2309,
+        "output": 440
+      },
+      "mode": "local",
+      "provider": "openai-codex",
+      "id": "gpt-6.3-astra",
+      "reasoning": "medium",
+      "elapsed_ms": 13407
+    }
+  ],
+  "recommendation": {
+    "data": {
+      "summary": "IA-APP-26-1102 — Northgate Textiles Ltd. Eligible value × margin is the binding cap at USD 174,003.50, below both the USD 190,000 request and the USD 260,000 available limit. The computed advance rounds to USD 174,000. No explicit block is recorded. L1 should reconcile the major shipment discrepancy on NT-24019 (27,000 of 30,000 kg shipped; eligible value reduced to USD 87,750) and confirm whether the ignored doc_10.pdf is relevant before deciding."
+    },
+    "usage": {
+      "input": 1160,
+      "output": 136
+    },
+    "mode": "local",
+    "provider": "openai-codex",
+    "id": "gpt-6.3-astra",
+    "reasoning": "medium",
+    "elapsed_ms": 8326
+  },
+  "result": {
+    "application_no": "IA-APP-26-1102",
+    "customer": "Northgate Textiles Ltd",
+    "special_instructions": [],
+    "advance_usd": 174000,
+    "advance_before_rounding_usd": 174003.5,
+    "binding_cap": "eligible × margin",
+    "caps": {
+      "requested amount": 190000.0,
+      "eligible × margin": 174003.5,
+      "available limit": 260000.0
+    },
+    "eligible_value_usd": 204710.0,
+    "tenor_days": 90,
+    "maturity_date": "2027-02-17",
+    "utilisation": 0.7133333333333334,
+    "risk_score": 10,
+    "risk_band": "LOW",
+    "route": "L1",
+    "levels": [
+      "L1"
+    ],
+    "flags": [
+      {
+        "id": "C00::doc_10.pdf ignored",
+        "rule": "C00",
+        "severity": "MINOR",
+        "detail": "doc_10.pdf ignored",
+        "invoice": "",
+        "points": 0
+      },
+      {
+        "id": "T06:NT-24019:Shipped 90.00% of invoice quantity",
+        "rule": "T06",
+        "severity": "MAJOR",
+        "detail": "Shipped 90.00% of invoice quantity",
+        "invoice": "NT-24019",
+        "points": 10
+      }
+    ],
+    "invoices": [
+      {
+        "file": "doc_02.pdf",
+        "invoice_no": "NT-24017",
+        "counterparty": "Marlowe Apparel Co.",
+        "fx": 1.08,
+        "value_used_usd": 66960.0,
+        "goods": 62000.0,
+        "freight": 0.0,
+        "eligible_base_usd": 66960.0,
+        "eligible_value_usd": 66960.0,
+        "ineligible": [],
+        "billed": 20000.0,
+        "shipped": 20000.0,
+        "unit": "KG",
+        "shipped_ratio": 1.0,
+        "transport": [
+          {
+            "doc_no": "BL-ALD-55012",
+            "file": "doc_06.pdf",
+            "quantity": 20000.0,
+            "unit": "KG"
+          }
+        ]
+      },
+      {
+        "file": "doc_03.pdf",
+        "invoice_no": "NT-24018",
+        "counterparty": "Marlowe Apparel Co.",
+        "fx": 1.0,
+        "value_used_usd": 50000.0,
+        "goods": 49500.0,
+        "freight": 500.0,
+        "eligible_base_usd": 50000.0,
+        "eligible_value_usd": 50000.0,
+        "ineligible": [],
+        "billed": 15000.0,
+        "shipped": 15000.0,
+        "unit": "KG",
+        "shipped_ratio": 1.0,
+        "transport": [
+          {
+            "doc_no": "BL-ALD-55087",
+            "file": "doc_07.pdf",
+            "quantity": 15000.0,
+            "unit": "KG"
+          }
+        ]
+      },
+      {
+        "file": "doc_04.pdf",
+        "invoice_no": "NT-24019",
+        "counterparty": "Riverside Garments Ltd",
+        "fx": 1.0,
+        "value_used_usd": 97500.0,
+        "goods": 97500.0,
+        "freight": 0.0,
+        "eligible_base_usd": 97500.0,
+        "eligible_value_usd": 87750.0,
+        "ineligible": [],
+        "billed": 30000.0,
+        "shipped": 27000.0,
+        "unit": "KG",
+        "shipped_ratio": 0.9,
+        "transport": [
+          {
+            "doc_no": "DN-NT-9031",
+            "file": "doc_08.pdf",
+            "quantity": 18000.0,
+            "unit": "KG"
+          },
+          {
+            "doc_no": "DN-NT-9044",
+            "file": "doc_09.pdf",
+            "quantity": 9000.0,
+            "unit": "KG"
+          }
+        ]
+      }
+    ],
+    "concentration": [
+      {
+        "party": "Marlowe Apparel Co.",
+        "share": 57.13,
+        "warning": false,
+        "amount": 116960.0
+      },
+      {
+        "party": "Riverside Garments Ltd",
+        "share": 42.87,
+        "warning": false,
+        "amount": 87750.0
+      }
+    ],
+    "prices": {},
+    "proposed_advance_usd": null,
+    "approved_advance_usd": null
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "user_id": "u-aisha",
+    "name": "Aisha Rahman",
+    "roles": [
+      "OPS_OFFICER"
+    ]
+  },
+  {
+    "user_id": "u-ben",
+    "name": "Ben Okafor",
+    "roles": [
+      "OPS_OFFICER"
+    ]
+  },
+  {
+    "user_id": "u-chen",
+    "name": "Chen Wei",
+    "roles": [
+      "COMPLIANCE_OFFICER"
+    ]
+  },
+  {
+    "user_id": "u-dana",
+    "name": "Dana Kowalski",
+    "roles": [
+      "TEAM_LEAD"
+    ]
+  },
+  {
+    "user_id": "u-eli",
+    "name": "Eli Navarro",
+    "roles": [
+      "TEAM_LEAD",
+      "OPS_MANAGER"
+    ]
+  },
+  {
+    "user_id": "u-farid",
+    "name": "Farid Hassan",
+    "roles": [
+      "OPS_MANAGER"
+    ]
+  },
+  {
+    "user_id": "u-grace",
+    "name": "Grace Lindqvist",
+    "roles": [
+      "CREDIT_MANAGER"
+    ]
+  }
+]

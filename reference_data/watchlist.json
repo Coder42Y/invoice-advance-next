@@ -1,0 +1,26 @@
+[
+  {
+    "entry_id": "WL-001",
+    "name": "OSTRANA MARINE TRADING LLC",
+    "country": "Veldra",
+    "list": "Restricted parties (fictional)"
+  },
+  {
+    "entry_id": "WL-002",
+    "name": "VELDRAN SHIPPING GROUP",
+    "country": "Veldra",
+    "list": "Restricted parties (fictional)"
+  },
+  {
+    "entry_id": "WL-003",
+    "name": "KARSK HOLDINGS LTD",
+    "country": "Zorvath",
+    "list": "Restricted parties (fictional)"
+  },
+  {
+    "entry_id": "WL-004",
+    "name": "BLACKTIDE COMMODITIES SA",
+    "country": "Cassmere",
+    "list": "Restricted parties (fictional)"
+  }
+]

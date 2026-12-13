@@ -1,0 +1,56 @@
+{
+  "countries": [
+    {
+      "country": "Aldoria",
+      "code": "AL",
+      "risk": "LOW",
+      "note": "Bank's home country"
+    },
+    {
+      "country": "Brevonia",
+      "code": "BR",
+      "risk": "LOW",
+      "note": ""
+    },
+    {
+      "country": "Cassmere",
+      "code": "CA",
+      "risk": "MEDIUM",
+      "note": ""
+    },
+    {
+      "country": "Veldra",
+      "code": "VE",
+      "risk": "HIGH",
+      "note": "Enhanced review: Compliance must clear"
+    },
+    {
+      "country": "Zorvath",
+      "code": "ZO",
+      "risk": "PROHIBITED",
+      "note": "No financing. Auto-reject, cannot be waived"
+    }
+  ],
+  "ports": [
+    {
+      "port": "Port Aldor",
+      "country": "Aldoria"
+    },
+    {
+      "port": "Brevon Harbour",
+      "country": "Brevonia"
+    },
+    {
+      "port": "Cassport",
+      "country": "Cassmere"
+    },
+    {
+      "port": "Veldra Bay",
+      "country": "Veldra"
+    },
+    {
+      "port": "Zor City",
+      "country": "Zorvath"
+    }
+  ]
+}

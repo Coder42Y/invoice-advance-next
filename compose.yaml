@@ -1,0 +1,35 @@
+name: invoice-desk-next
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: desk
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Provide a dedicated database password}
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U desk"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - db:/var/lib/postgresql/data
+  api:
+    build: {context: ., target: api}
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      DEV_DATABASE_URL: postgresql://desk:${POSTGRES_PASSWORD}@db/desk
+      IA_DEV_AGENT: http://agent:4279
+      IA_CONTAINER: "1"
+      IA_REPLAY_ONLY: ${IA_REPLAY_ONLY:-1}
+    ports: ["127.0.0.1:8967:8567"]
+    volumes:
+      - files:/desk/.data
+  agent:
+    profiles: [live]
+    build: {context: ., target: agent}
+    environment:
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+      BAILIAN_MODEL: ${BAILIAN_MODEL:-qwen3.7-plus}
+volumes:
+  db:
+  files:

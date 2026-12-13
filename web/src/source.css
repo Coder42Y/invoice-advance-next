@@ -1,0 +1,96 @@
+main.with-source {
+  grid-template-columns: 0 minmax(320px, 26%) minmax(445px, 35%) minmax(
+      410px,
+      1fr
+    );
+}
+.with-source > aside {
+  visibility: hidden;
+}
+.source-pane {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-left: var(--border);
+  animation: source-in 0.18s ease;
+}
+.source-pane .bar {
+  padding-inline: 16px;
+}
+.source-field {
+  padding: 15px 18px 12px;
+  overflow: auto;
+  max-height: 32vh;
+}
+.source-field select {
+  width: 100%;
+  text-transform: capitalize;
+}
+.source-quote {
+  border-left: 2px solid #d08a19;
+  margin: 14px 0 7px;
+  padding-left: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.segments {
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.segments button {
+  font-size: 12px;
+  padding: 6px 8px;
+}
+.pager {
+  border-top: var(--border);
+  padding: 5px 12px;
+  gap: 4px;
+}
+.pager button {
+  border: 0;
+  min-width: 32px;
+  height: 32px;
+  padding: 6px;
+}
+.paper-frame {
+  overflow: auto;
+  flex: 1;
+  background: #e9ebee;
+  padding: 14px;
+  min-height: 0;
+  overscroll-behavior: contain;
+}
+.paper-frame .sheet {
+  margin: 0;
+  box-shadow: 0 2px 6px #0001;
+}
+.paper-frame .sheet mark {
+  background: rgba(255, 201, 55, 0.4);
+  outline: 2px solid #c98005;
+  mix-blend-mode: multiply;
+  border-radius: 2px;
+}
+@keyframes source-in {
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+}
+@media (max-width: 1190px) {
+  main.with-source {
+    grid-template-columns: 0 0 minmax(430px, 50%) minmax(390px, 1fr);
+  }
+  .with-source .team {
+    visibility: hidden;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .source-pane {
+    animation: none;
+  }
+}

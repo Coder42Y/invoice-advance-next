@@ -1,0 +1,38 @@
+[
+  {
+    "customer_id": "CUST-1001",
+    "seller": "Greenleaf Fertilisers Co.",
+    "invoice_no": "INV-2026-0042",
+    "invoice_date": "2026-09-14",
+    "currency": "USD",
+    "amount": 61500.0,
+    "financed_in_case": "IA-2026-0815"
+  },
+  {
+    "customer_id": "CUST-1001",
+    "seller": "Greenleaf Fertilisers Co.",
+    "invoice_no": "GF-INV-5390",
+    "invoice_date": "2026-08-01",
+    "currency": "USD",
+    "amount": 44200.0,
+    "financed_in_case": "IA-2026-0702"
+  },
+  {
+    "customer_id": "CUST-1003",
+    "seller": "Northgate Textiles Ltd",
+    "invoice_no": "NT-23988",
+    "invoice_date": "2026-09-30",
+    "currency": "USD",
+    "amount": 48000.0,
+    "financed_in_case": "IA-2026-0861"
+  },
+  {
+    "customer_id": "CUST-1002",
+    "seller": "Halvorsen Engine Works Ltd",
+    "invoice_no": "HEW-1184",
+    "invoice_date": "2026-10-02",
+    "currency": "USD",
+    "amount": 92000.0,
+    "financed_in_case": "IA-2026-0877"
+  }
+]

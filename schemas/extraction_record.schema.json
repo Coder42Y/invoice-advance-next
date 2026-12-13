@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Extraction record",
+  "type": "object",
+  "required": [
+    "case_id",
+    "file",
+    "doc_type",
+    "type_confidence",
+    "fields"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "file": {
+      "type": "string"
+    },
+    "doc_type": {
+      "enum": [
+        "APPLICATION",
+        "INVOICE",
+        "PURCHASE_ORDER",
+        "TRANSPORT_DOCUMENT",
+        "PACKING_LIST",
+        "UNKNOWN"
+      ]
+    },
+    "type_confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/field"
+      }
+    }
+  },
+  "$defs": {
+    "field": {
+      "type": "object",
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "properties": {
+        "value": {},
+        "raw": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_text": {
+          "type": "string"
+        },
+        "bbox": {
+          "type": "object",
+          "description": "optional: left, top, width, height as fractions of the page"
+        }
+      }
+    }
+  },
+  "x-fields-by-type": {
+    "APPLICATION": [
+      "application_no",
+      "application_date",
+      "customer_id",
+      "applicant_name",
+      "transaction_type",
+      "counterparties",
+      "invoice_numbers",
+      "requested_amount",
+      "requested_currency",
+      "requested_tenor_days",
+      "goods_description",
+      "signatory_name",
+      "signed"
+    ],
+    "INVOICE": [
+      "invoice_no",
+      "invoice_date",
+      "seller",
+      "seller_country",
+      "buyer",
+      "buyer_country",
+      "currency",
+      "po_ref",
+      "incoterm",
+      "lines",
+      "stated_subtotal",
+      "freight",
+      "tax",
+      "discount",
+      "stated_total",
+      "payment_terms_days",
+      "due_date"
+    ],
+    "PURCHASE_ORDER": [
+      "po_no",
+      "po_date",
+      "buyer",
+      "seller",
+      "currency",
+      "lines",
+      "total",
+      "delivery_terms"
+    ],
+    "TRANSPORT_DOCUMENT": [
+      "doc_no",
+      "doc_kind",
+      "shipper",
+      "consignee",
+      "port_of_loading",
+      "port_of_discharge",
+      "shipment_date",
+      "vessel",
+      "invoice_refs",
+      "goods_description",
+      "quantity",
+      "unit",
+      "gross_weight_kg"
+    ],
+    "PACKING_LIST": [
+      "pl_no",
+      "invoice_ref",
+      "packages",
+      "quantity",
+      "unit",
+      "net_weight_kg",
+      "gross_weight_kg"
+    ],
+    "UNKNOWN": []
+  }
+}
