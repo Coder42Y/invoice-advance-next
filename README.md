@@ -35,7 +35,8 @@ IA_RUNTIME=local IA_AGENT_PORT=4480 node server.mjs
 ```
 
 ```sh
-DASHSCOPE_API_KEY="$(security find-generic-password -s ForAxrail.Bailian -w)" IA_RUNTIME=cloud node server.mjs
+: "${DASHSCOPE_API_KEY:?Set DASHSCOPE_API_KEY before starting the cloud agent}"
+DASHSCOPE_API_KEY="$DASHSCOPE_API_KEY" IA_RUNTIME=cloud node server.mjs
 ```
 
 The Copilot uses the Bailian service. Run live selects the document and recommendation provider. Each call can incur charges. No secrets are stored in the recordings.
